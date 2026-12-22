@@ -1,0 +1,59 @@
+
+{"id":"220:3710","name":"STU / Pickleball registration cancelled","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"220:3711","name":"Header","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[88px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"220:3712","name":"University identity","css":"absolute h-[36px] left-[31px] overflow-clip top-[25px] w-[450px]","tag":"div","children":[
+{"id":"220:3713","name":"Clubify brand","css":"absolute h-[36px] left-0 overflow-clip top-0 w-[138px]","tag":"div","children":[
+{"id":"220:3714","name":"Brand mark","css":"absolute left-0 size-[36px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6dc2ae5385675ef2.svg"}]},
+{"id":"220:3716","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[46px] not-italic text-[#20243a] text-[26px] top-[2.5px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"220:3717","name":"Portal context","css":"absolute h-[18px] left-[210px] overflow-clip top-[9px] w-[240px]","tag":"div","children":[
+{"id":"220:3718","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-0 not-italic text-[#20243a] text-[14px] top-[0.5px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"220:3719","name":"Divider","css":"absolute bg-[#e5e7eb] h-[18px] left-[138px] top-0 w-px","tag":"div"},
+{"id":"220:3720","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[151px] not-italic text-[#697086] text-[13px] top-px whitespace-nowrap","tag":"p","text":"Student portal"}]}]},
+{"id":"220:3721","name":"Account controls","css":"absolute h-[40px] left-[1145px] overflow-clip top-[23px] w-[262px]","tag":"div","children":[
+{"id":"220:3722","name":"bell","css":"absolute block left-0 size-[20px] top-[10px]","tag":"a","to":"220:11678","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7a56208d721b0ba9.svg"}]},
+{"id":"220:3724","name":"Divider","css":"absolute bg-[#e5e7eb] h-[32px] left-[40px] top-[4px] w-px","tag":"div"},
+{"id":"220:3725","name":"Avatar","css":"absolute bg-[#eeeafe] left-[61px] overflow-clip rounded-[100px] size-[40px] top-0","tag":"div","children":[
+{"id":"220:3726","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[11px] not-italic text-[#6254d9] text-[13px] top-[12px] whitespace-nowrap","tag":"p","text":"AT"}]},
+{"id":"220:3727","name":"Account","css":"[word-break:break-word] absolute h-[36px] leading-[normal] left-[121px] not-italic overflow-clip top-[2px] w-[105px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:3728","css":"absolute font-semibold left-0 text-[#20243a] text-[14px] top-0","tag":"p","text":"Alex Tan"},
+{"id":"220:3729","css":"absolute font-normal left-0 text-[#697086] text-[12px] top-[21px]","tag":"p","text":"Computer Science"}]},
+{"id":"220:3730","name":"chevron-down","css":"absolute left-[246px] size-[16px] top-[12px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"220:3732","name":"Portal body","css":"absolute h-[912px] left-0 overflow-clip top-[88px] w-[1440px]","tag":"div","children":[
+{"id":"220:3733","name":"Sidebar","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[912px] left-0 overflow-clip top-0 w-[232px]","tag":"div","children":[
+{"id":"220:3734","name":"Navigation","css":"absolute h-[253px] left-[15px] overflow-clip top-[31px] w-[200px]","tag":"div","children":[
+{"id":"220:3736","name":"Navigation spacing","css":"absolute bg-white h-[8px] left-0 top-[21px] w-px","tag":"div"},
+{"id":"220:3737","name":"Navigation item","css":"absolute bg-[#eeeafe] block h-[48px] left-0 overflow-clip rounded-[8px] top-[37px] w-[200px]","tag":"a","to":"220:3777","children":[
+{"id":"220:3738","name":"compass","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6e3b790df2fa6d9d.svg"}]},
+{"id":"220:3740","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[46px] not-italic text-[#6254d9] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Discover Events"}]},
+{"id":"220:3741","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[93px] w-[200px]","tag":"a","to":"220:7631","children":[
+{"id":"220:3742","name":"calendar-check","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1c97c1afdced64b3.svg"}]},
+{"id":"220:3744","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"220:3745","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[149px] w-[200px]","tag":"a","to":"220:11678","children":[
+{"id":"220:3746","name":"megaphone","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"319118614f82359f.svg"}]},
+{"id":"220:3748","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"220:3749","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[205px] w-[200px]","tag":"a","to":"220:12686","children":[
+{"id":"220:3750","name":"user-round","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"294f22394813ad81.svg"}]},
+{"id":"220:3752","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Profile"}]}]},
+{"id":"220:3753","name":"Sidebar support","css":"absolute h-[233px] left-[15px] overflow-clip top-[654px] w-[200px]","tag":"div","children":[
+{"id":"220:3754","name":"Campus note","css":"[word-break:break-word] absolute bg-[#e2f7f3] font-normal h-[113px] left-0 not-italic overflow-clip rounded-[12px] top-0 w-[200px]","tag":"div","children":[
+{"id":"220:3757","css":"absolute leading-[normal] left-[16px] text-[#20243a] text-[14px] top-[16px] w-[168px]","tag":"p","text":"Make campus yours."},
+{"id":"220:3758","css":"absolute leading-[1.5] left-[16px] text-[#697086] text-[12px] top-[43px] w-[168px]","tag":"p","text":"Meet your people. Try something new. Start with an event."}]},
+{"id":"220:3759","name":"Help link","css":"absolute h-[18px] left-0 overflow-clip top-[137px] w-[144px]","tag":"div","children":[
+{"id":"220:3760","name":"circle-help","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"b408afe380e11a55.svg"}]},
+{"id":"220:3762","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] top-0 whitespace-nowrap","tag":"p","text":"Help & support"}]},
+{"id":"220:3763","name":"Sign out","css":"absolute block h-[18px] left-0 overflow-clip top-[179px] w-[103px]","tag":"a","to":"5:38450","children":[
+{"id":"220:3764","name":"log-out","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dbf0749056dd00e0.svg"}]},
+{"id":"220:3766","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] text-left top-0 whitespace-nowrap","tag":"p","text":"Sign out"}]}]},
+{"id":"654:1108","name":"sucess sound effect 1","css":"absolute h-[120px] left-[39px] opacity-0 top-[315px] w-[143px]","tag":"div"}]},
+{"id":"220:3768","name":"Main Content","css":"absolute h-[1909px] left-[232px] overflow-clip top-0 w-[1208px]","tag":"div","children":[
+{"id":"220:3769","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[36px] not-italic text-[#a52f46] text-[40px] top-[102px] w-[1060px]","tag":"p","text":"Registration cancelled"},
+{"id":"220:3770","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[37px] not-italic text-[#505875] text-[17px] top-[168px] w-[1000px]","tag":"p","text":"Pickleball Beginners Gathering"},
+{"id":"220:3771","name":"Event information","css":"[word-break:break-word] absolute bg-white border border-[#e5e7eb] border-solid h-[350px] leading-[normal] left-[36px] not-italic overflow-clip rounded-[16px] top-[225px] w-[1040px]","tag":"div","children":[
+{"id":"220:3772","css":"absolute font-semibold left-[27px] text-[#6254d9] text-[18px] top-[25px] w-[980px]","tag":"p","text":"Cancelled · Your place has been released"},
+{"id":"220:3773","css":"absolute font-normal left-[27px] text-[#20243a] text-[17px] top-[75px] w-[970px]","tag":"p","text":"You can browse other campus events or return to your upcoming registrations."}]},
+{"id":"220:3774","name":"Student action / Secondary","css":"absolute bg-[#f0eeff] content-stretch flex h-[48px] items-center justify-center left-[36px] rounded-[10px] top-[25px] w-[220px]","tag":"div","to":"220:1048","children":[
+{"id":"220:13334","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Back to Discover Events"}]},
+{"id":"220:3775","name":"Student action / Primary","css":"absolute bg-[#6254d9] content-stretch flex h-[48px] items-center justify-center left-[64px] rounded-[10px] top-[500px] w-[216px]","tag":"div","to":"220:3777","children":[
+{"id":"220:13332","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap","tag":"p","text":"Discover events"}]},
+{"id":"220:3776","name":"Student action / Secondary","css":"absolute bg-[#f0eeff] content-stretch flex h-[48px] items-center justify-center left-[294px] rounded-[10px] top-[500px] w-[216px]","tag":"div","to":"220:7631","children":[
+{"id":"220:13334","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"My Events"}]}]}]}]}

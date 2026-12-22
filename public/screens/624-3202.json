@@ -1,0 +1,78 @@
+
+{"id":"624:3202","name":"05 · Clubs / clubConfirm","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"624:3203","name":"Admin header","css":"absolute bg-white h-[88px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"624:3204","name":"Header divider","css":"absolute bg-[#e5e7eb] h-px left-0 top-[87px] w-[1440px]","tag":"div"},
+{"id":"624:3205","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[76px] not-italic text-[#20243a] text-[22px] top-[24px] whitespace-nowrap","tag":"p","text":"Clubify"},
+{"id":"624:3206","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[77px] not-italic text-[#545c70] text-[12px] top-[50px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"624:3207","name":"Brand separator","css":"absolute bg-[#e5e7eb] h-[34px] left-[237px] top-[27px] w-px","tag":"div"},
+{"id":"624:3208","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[261px] not-italic text-[#545c70] text-[15px] top-[34px] whitespace-nowrap","tag":"p","text":"University Admin portal"},
+{"id":"624:6175","name":"Icon / brand","css":"absolute left-[32px] size-[36px] top-[25px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1f7463194708e442.svg"}]},
+{"id":"624:3210","name":"Taylor Wong · View profile","css":"absolute block h-[54px] left-[1198px] overflow-clip top-[17px] w-[218px]","tag":"a","to":"624:3713","children":[
+{"id":"624:3211","name":"Avatar","css":"absolute bg-[#eeeaff] left-[12px] overflow-clip rounded-[20px] size-[40px] top-[7px]","tag":"div","children":[
+{"id":"624:3212","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[9px] not-italic text-[#6254d9] text-[13px] text-left top-[12px] whitespace-nowrap","tag":"p","text":"TW"}]},
+{"id":"624:3213","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[64px] not-italic text-[#20243a] text-[14px] text-left top-[9px] whitespace-nowrap","tag":"p","text":"Taylor Wong"},
+{"id":"624:3214","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[64px] not-italic text-[#545c70] text-[12px] text-left top-[29px] whitespace-nowrap","tag":"p","text":"Student LIFE"}]}]},
+{"id":"624:3215","name":"Sidebar","css":"absolute bg-white h-[832px] left-0 overflow-clip top-[88px] w-[240px]","tag":"div","children":[
+{"id":"624:3216","name":"Sidebar divider","css":"absolute bg-[#e5e7eb] h-[832px] left-[239px] top-0 w-px","tag":"div"},
+{"id":"624:3217","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[24px] not-italic text-[#545c70] text-[11px] top-[32px] whitespace-nowrap","tag":"p","text":"UNIVERSITY WORKSPACE"},
+{"id":"624:3218","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[24px] not-italic text-[#20243a] text-[19px] top-[54px] whitespace-nowrap","tag":"p","text":"Student LIFE"},
+{"id":"624:3219","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[24px] not-italic text-[#545c70] text-[13px] top-[82px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"624:3220","name":"Dashboard","css":"absolute block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[126px] w-[208px]","tag":"a","to":"624:14","children":[
+{"id":"624:6164","name":"Icon / Dashboard","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6165","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6168","name":"Group","css":"absolute inset-[12.5%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-2.5px_-2.5px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.67%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"0ecd4b91c11be487.svg"}]}]}]}]},
+{"id":"624:3222","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[44px] not-italic text-[#20243a] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"Dashboard"}]},
+{"id":"624:3223","name":"Event Approvals","css":"absolute block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[178px] w-[208px]","tag":"a","to":"624:113","children":[
+{"id":"624:6153","name":"Icon / Event Approvals","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6154","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6157","name":"Group","css":"absolute inset-[8.33%_16.67%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-3.334px_-1.666px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.1%_-6.38%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"2c6ac73599b8fa4c.svg"}]}]}]}]},
+{"id":"624:3225","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[44px] not-italic text-[#20243a] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"Event Approvals"}]},
+{"id":"624:3226","name":"All Events","css":"absolute block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[230px] w-[208px]","tag":"a","to":"624:2079","children":[
+{"id":"624:6142","name":"Icon / All Events","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6143","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6146","name":"Group","css":"absolute inset-[8.33%_12.5%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-2.5px_-1.666px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.1%_-5.67%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"57117b2484d6ea32.svg"}]}]}]}]},
+{"id":"624:3228","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[44px] not-italic text-[#20243a] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"All Events"}]},
+{"id":"624:3229","name":"Clubs","css":"absolute bg-[#eeeaff] block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[282px] w-[208px]","tag":"a","to":"624:2667","children":[
+{"id":"624:6131","name":"Icon / Clubs","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6132","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6135","name":"Group","css":"absolute inset-[12.5%_8.33%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-1.666px_-2.5px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.67%_-5.1%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"336a39244e669dbc.svg"}]}]}]}]},
+{"id":"624:3231","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[44px] not-italic text-[#4536aa] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"Clubs"}]},
+{"id":"624:3232","name":"Announcements","css":"absolute block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[334px] w-[208px]","tag":"a","to":"624:3262","children":[
+{"id":"624:6120","name":"Icon / Announcements","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6121","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6124","name":"Group","css":"absolute inset-[12.5%_12.5%_8.33%_12.5%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-2.5px_-2.5px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.37%_-5.67%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"6d7d1e5db2c0ccd9.svg"}]}]}]}]},
+{"id":"624:3234","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[44px] not-italic text-[#20243a] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"624:3235","name":"My Profile","css":"absolute block h-[44px] left-[16px] overflow-clip rounded-[8px] top-[386px] w-[208px]","tag":"a","to":"624:3713","children":[
+{"id":"624:6109","name":"Icon / My Profile","css":"absolute left-[12px] overflow-clip size-[20px] top-[12px]","tag":"div","children":[
+{"id":"624:6110","name":"Clip path group","css":"absolute contents inset-0","tag":"div","children":[
+{"id":"624:6113","name":"Group","css":"absolute inset-[12.5%_16.67%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-3.334px_-2.5px] mask-size-[20px_20px]","tag":"div","mask":"9de843a124e4cf0a.svg","children":[{"css":"absolute inset-[-5.67%_-6.38%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"e7b05a07e2d3bad3.svg"}]}]}]}]},
+{"id":"624:3237","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[44px] not-italic text-[#20243a] text-[14px] text-left top-[13px] whitespace-nowrap","tag":"p","text":"My Profile"}]},
+{"id":"624:3238","name":"Account divider","css":"absolute bg-[#e5e7eb] h-px left-[24px] top-[744px] w-[192px]","tag":"div"},
+{"id":"624:6102","name":"Quiet action","css":"absolute content-stretch flex h-[44px] items-center left-[24px] px-[2px] rounded-[8px] top-[755px]","tag":"a","to":"624:3998","children":[
+{"id":"624:6103","name":"Label","css":"[word-break:break-word] font-semibold leading-[0] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"div","to":"5:38450","children":[{"css":"leading-[normal]","tag":"p","text":"Sign out"}]}]}]},
+{"id":"624:3240","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[272px] not-italic text-[#6254d9] text-[11px] top-[119px] whitespace-nowrap","tag":"p","text":"UNIVERSITY ADMIN PORTAL"},
+{"id":"624:6099","name":"Quiet action","css":"absolute content-stretch flex h-[44px] items-center left-[272px] px-[2px] rounded-[8px] top-[138px]","tag":"a","to":"624:2803","children":[
+{"id":"624:6100","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"p","text":"← Club details"}]},
+{"id":"624:3242","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[272px] not-italic text-[#20243a] text-[35px] top-[190px] whitespace-nowrap","tag":"p","text":"Edit club information"},
+{"id":"624:3243","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[272px] not-italic text-[#545c70] text-[15px] top-[242px] whitespace-nowrap","tag":"p","text":"Sunway Business Investment Society"},
+{"id":"624:3244","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[272px] not-italic text-[#545c70] text-[12px] top-[881px] whitespace-nowrap","tag":"p","text":"Clubify · Sunway University"},
+{"id":"624:3245","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[1218px] not-italic text-[#545c70] text-[12px] top-[881px] whitespace-nowrap","tag":"p","text":"Fictional demonstration data"},
+{"id":"624:3246","name":"Club contact","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[326px] left-[272px] overflow-clip rounded-[14px] top-[276px] w-[760px]","tag":"div","children":[
+{"id":"624:3247","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[23px] not-italic text-[#20243a] text-[14px] top-[23px] whitespace-nowrap","tag":"p","text":"Club name"},
+{"id":"624:3248","name":"Club name input","css":"absolute bg-white border border-[#9ba1b2] border-solid h-[44px] left-[23px] overflow-clip rounded-[8px] top-[47px] w-[700px]","tag":"div","children":[
+{"id":"624:3249","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[11px] not-italic text-[#20243a] text-[14px] top-[11px] w-[676px]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"624:3250","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[23px] not-italic text-[#20243a] text-[14px] top-[114px] whitespace-nowrap","tag":"p","text":"Contact email *"},
+{"id":"624:3251","name":"Contact email * input","css":"absolute bg-white border border-[#9ba1b2] border-solid h-[44px] left-[23px] overflow-clip rounded-[8px] top-[138px] w-[700px]","tag":"div","children":[
+{"id":"624:3252","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[11px] not-italic text-[#20243a] text-[14px] top-[11px] w-[676px]","tag":"p","text":"sbis@sunway.example"}]},
+{"id":"624:6096","name":"Secondary action","css":"absolute bg-white border border-[#9ba1b2] border-solid content-stretch flex h-[44px] items-center left-[490px] px-[14px] rounded-[8px] top-[243px]","tag":"a","to":"624:2803","children":[
+{"id":"624:6097","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Cancel"}]},
+{"id":"624:6093","name":"Primary action","css":"absolute bg-[#6254d9] content-stretch flex h-[44px] items-center left-[583px] px-[14px] rounded-[8px] top-[243px]","tag":"div","children":[
+{"id":"624:6094","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap","tag":"p","text":"Review changes"}]}]},
+{"id":"624:3255","name":"Dialog backdrop","css":"absolute bg-[#20243a] h-[920px] left-0 opacity-52 top-0 w-[1440px]","tag":"div","to":"624:3149","escape":true},
+{"id":"624:3256","name":"Save club information?","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[305px] left-[422px] overflow-clip rounded-[16px] top-[307.5px] w-[596px]","tag":"div","children":[
+{"id":"624:3257","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[27px] not-italic text-[#20243a] text-[25px] top-[25px] whitespace-nowrap","tag":"p","text":"Save club information?"},
+{"id":"624:3258","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[27px] not-italic text-[#545c70] text-[14px] top-[71px] w-[540px]","tag":"p","text":"The directory contact for Sunway Business Investment Society will be updated."},
+{"id":"624:6090","name":"Secondary action","css":"absolute bg-white border border-[#9ba1b2] border-solid content-stretch flex h-[44px] items-center left-[308px] px-[14px] rounded-[8px] top-[228px]","tag":"a","to":"624:3149","children":[
+{"id":"624:6091","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Back to edit"}]},
+{"id":"624:6087","name":"Primary action","css":"absolute bg-[#6254d9] content-stretch flex h-[44px] items-center left-[440px] px-[14px] rounded-[8px] top-[228px]","tag":"a","to":"624:3029","children":[
+{"id":"624:6088","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[14px] text-left text-white whitespace-nowrap","tag":"p","text":"Confirm save"}]}]}]}

@@ -1,0 +1,12 @@
+
+{"id":"479:468","name":"STU-01 / Discover Events","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"483:876","name":"Discover Events 1","css":"absolute h-[1997px] left-0 top-0 w-[1440px]","tag":"div","children":[{"css":"absolute inset-0 max-w-none object-cover pointer-events-none size-full","tag":"img","src":"021f5f04932d8a69.png"}]},
+{"id":"483:878","name":"Modal overlay","css":"absolute bg-[#20243a80] h-[1997px] left-0 top-0 w-[1440px]","tag":"div"},
+{"id":"479:23","name":"Tutorial 1 / Welcome to Clubify","css":"-translate-x-1/2 absolute bg-[#d5deff] h-[457px] left-[calc(50%+60px)] overflow-clip rounded-[18px] top-[165px] w-[846px]","tag":"div","children":[
+{"id":"479:24","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[80px] not-italic text-[#6254d9] text-[54px] top-[88px] whitespace-nowrap","tag":"p","text":"◈"},
+{"id":"479:25","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[750px] not-italic text-[#6254d9] text-[20px] top-[102px] whitespace-nowrap","tag":"p","text":"1 / 4"},
+{"id":"479:26","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[80px] not-italic text-[#20243a] text-[38px] top-[187px] whitespace-nowrap","tag":"p","text":"Welcome to Clubify"},
+{"id":"479:27","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[80px] not-italic text-[#20243a] text-[19px] top-[264px] whitespace-nowrap","tag":"p","text":"Discover university events, join activities and explore new interests in one place."},
+{"id":"479:28","name":"Skip Tutorial","css":"[word-break:break-word] absolute block font-semibold leading-[0] left-[688px] not-italic text-[#5143bd] text-[17px] top-[38px] whitespace-nowrap","tag":"a","to":"220:1048","children":[{"css":"leading-[normal]","tag":"p","text":"Skip Tutorial"}]},
+{"id":"479:871","name":"Search “pickleball”","css":"absolute bg-[#6254d9] content-stretch flex h-[48px] items-center justify-center left-[575px] rounded-[10px] top-[362px] w-[216px]","tag":"a","to":"483:881","children":[
+{"id":"I479:871;220:13332","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[20px] text-left text-white whitespace-nowrap","tag":"p","text":"Next"}]}]}]}

@@ -1,0 +1,218 @@
+
+{"id":"508:11184","name":"CLUB-15 / Finance Foundations Workshop","css":"bg-[#f8f9fc] content-stretch flex flex-col items-start relative size-full","tag":"div","children":[
+{"id":"508:11185","name":"Header","css":"bg-white border-[#e5e7eb] border-b border-solid content-stretch flex h-[88px] items-center justify-between overflow-clip px-[32px] relative shrink-0 w-full","tag":"div","children":[
+{"id":"520:380","name":"University identity","css":"content-stretch flex gap-[72px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:381","name":"Clubify brand","css":"content-stretch flex gap-[10px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:382","name":"Brand mark","css":"relative shrink-0 size-[36px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"e0264deff1ee4c82.svg"}]},
+{"id":"520:384","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[26px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"520:385","name":"Portal context","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:386","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"520:387","name":"Divider","css":"bg-[#e5e7eb] h-[18px] relative shrink-0 w-px","tag":"div"},
+{"id":"520:388","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] whitespace-nowrap","tag":"p","text":"Committee portal"}]}]},
+{"id":"520:389","name":"Account controls","css":"content-stretch flex gap-[12px] h-[40px] items-center justify-end overflow-clip relative shrink-0 w-[258px]","tag":"div","children":[
+{"id":"520:390","name":"Avatar","css":"bg-[#f0eeff] content-stretch flex items-center justify-center overflow-clip relative rounded-[20px] shrink-0 size-[40px]","tag":"div","children":[
+{"id":"520:391","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] whitespace-nowrap","tag":"p","text":"JL"}]},
+{"id":"520:392","name":"Account identity","css":"[word-break:break-word] content-stretch flex flex-col gap-[2px] h-[40px] items-start justify-center leading-[normal] not-italic overflow-clip relative shrink-0 w-[148px] whitespace-nowrap","tag":"div","children":[
+{"id":"520:393","css":"font-semibold relative shrink-0 text-[#20243a] text-[14px]","tag":"p","text":"Jamie Lee"},
+{"id":"520:394","css":"font-normal relative shrink-0 text-[#505875] text-[12px]","tag":"p","text":"Event Director"}]},
+{"id":"520:395","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#505875] text-[14px] whitespace-nowrap","tag":"p","text":"▾"}]}]},
+{"id":"508:11186","name":"Portal body","css":"content-stretch flex items-start min-h-[992px] overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11187","name":"Sidebar","css":"bg-white border-[#e5e7eb] border-r border-solid content-stretch flex flex-col items-start justify-between min-h-[992px] overflow-clip pb-[24px] pt-[32px] px-[16px] relative self-stretch shrink-0 w-[240px]","tag":"div","children":[
+{"id":"508:11188","name":"Navigation","css":"content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11190","name":"Club identity","css":"content-stretch flex gap-[10px] items-center overflow-clip py-[16px] relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11191","name":"Club mark","css":"bg-[#27234e] content-stretch flex items-center justify-center overflow-clip relative rounded-[10px] shrink-0 size-[40px]","tag":"div","children":[
+{"id":"508:11192","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[11px] text-white whitespace-nowrap","tag":"p","text":"SBIS"}]},
+{"id":"508:11193","css":"[word-break:break-word] flex-[1_0_0] font-semibold leading-[normal] min-w-px not-italic relative text-[#20243a] text-[12px]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"508:11194","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:7016","children":[
+{"id":"508:11195","name":"layout-dashboard","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"0ca2f9f12125d49f.svg"}]},
+{"id":"508:11197","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Dashboard"}]},
+{"id":"508:11198","name":"Navigation item","css":"bg-[#eeeafe] content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:10483","children":[
+{"id":"508:11199","name":"calendar-check","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"8485a9347c9897ff.svg"}]},
+{"id":"508:11201","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"508:11202","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:7257","children":[
+{"id":"508:11203","name":"file-text","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"41052c21a7b52493.svg"}]},
+{"id":"508:11205","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Event Proposals"}]},
+{"id":"508:11206","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:11391","children":[
+{"id":"508:11207","name":"users-round","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7063f7e6c6c1fad3.svg"}]},
+{"id":"508:11209","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Participants"}]},
+{"id":"508:11210","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:12023","children":[
+{"id":"508:11211","name":"megaphone","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3eaafbe72c392064.svg"}]},
+{"id":"508:11213","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"508:11214","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:12504","children":[
+{"id":"508:11215","name":"building-2","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f2cd8bef180f3708.svg"}]},
+{"id":"508:11217","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Club Profile"}]}]},
+{"id":"508:11218","name":"Sidebar support","css":"content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11219","name":"Committee guidance","css":"[word-break:break-word] bg-[#e2f7f3] content-stretch flex flex-col gap-[10px] items-start not-italic overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:11220","css":"font-semibold leading-[normal] relative shrink-0 text-[#20243a] text-[14px] w-full","tag":"p","text":"Make campus happen."},
+{"id":"508:11221","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"Plan with purpose. Bring your community together."}]},
+{"id":"508:11222","name":"Help link","css":"content-stretch flex gap-[10px] items-start overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"508:11223","name":"circle-help","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f29d78b170910c64.svg"}]},
+{"id":"508:11225","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] whitespace-nowrap","tag":"p","text":"Help & support"}]},
+{"id":"508:11226","name":"Sign out","css":"content-stretch flex gap-[10px] items-start overflow-clip relative shrink-0","tag":"a","to":"5:38450","children":[
+{"id":"508:11227","name":"log-out","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"a22576e2747b2d8f.svg"}]},
+{"id":"508:11229","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] text-left whitespace-nowrap","tag":"p","text":"Sign out"}]}]}]},
+{"id":"508:11231","name":"Main Content","css":"content-stretch flex flex-[1_0_0] flex-col items-start justify-between min-h-[992px] min-w-px overflow-clip p-[32px] relative","tag":"div","children":[
+{"id":"508:11232","name":"Page content","css":"content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11233","name":"Back navigation","css":"content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0","tag":"a","to":"508:10967","children":[
+{"id":"508:11234","name":"arrow-left","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dbd317e9720e7193.svg"}]},
+{"id":"508:11236","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Back to Past Events"}]},
+{"id":"508:11237","name":"Page Heading","css":"content-stretch flex gap-[24px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11238","name":"Page introduction","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:11240","css":"font-bold leading-[normal] min-w-full relative shrink-0 text-[#20243a] text-[32px] w-[min-content]","tag":"p","text":"Finance Foundations Workshop"},
+{"id":"508:11241","css":"font-normal leading-[1.6] min-w-full relative shrink-0 text-[#697086] text-[14px] w-[min-content]","tag":"p","text":"Historical records & feedback · 9 Oct 2026 · Completed event"}]},
+{"id":"508:11242","name":"Action button","css":"content-stretch flex flex-col gap-[6px] items-start overflow-clip relative shrink-0 w-[320px]","tag":"div","children":[
+{"id":"508:11243","name":"Export unavailable","css":"bg-[#edf0f5] border border-[#edf0f5] border-solid content-stretch flex h-[48px] items-center justify-center overflow-clip px-[8px] relative rounded-[8px] shrink-0 w-full","tag":"div","children":[
+{"id":"520:1051","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#505875] text-[13px] whitespace-nowrap","tag":"p","text":"Export unavailable"}]},
+{"id":"508:11244","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] w-full","tag":"p","text":"Full records unavailable"}]}]},
+{"id":"508:11245","name":"Information card","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col items-start p-[24px] relative rounded-[16px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:11246","name":"Event Information","css":"content-stretch flex gap-[24px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11247","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start leading-[normal] min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:11248","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Organiser"},
+{"id":"508:11249","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"508:11250","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start leading-[normal] min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:11251","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Date and time"},
+{"id":"508:11252","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"9 Oct 2026 · 2:00–4:00 PM "}]},
+{"id":"508:11253","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start leading-[normal] min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:11254","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Venue"},
+{"id":"508:11255","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Seminar Room 2, Sunway University"}]},
+{"id":"508:11256","name":"Status badge","css":"bg-[#f8f9fc] content-stretch flex items-center justify-center overflow-clip px-[4px] py-[6px] relative rounded-[100px] shrink-0","tag":"div","children":[
+{"id":"520:1052","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#505875] text-[12px] whitespace-nowrap","tag":"p","text":"Completed"}]}]}]},
+{"id":"508:11257","name":"Statistics","css":"[word-break:break-word] content-stretch flex gap-[16px] items-start not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11258","name":"Statistics card","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px overflow-clip p-[20px] relative rounded-[12px]","tag":"div","children":[
+{"id":"508:11259","name":"Metric","css":"content-stretch flex flex-col gap-[4px] h-[60px] items-start leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap","tag":"div","children":[
+{"id":"520:1053","css":"font-medium relative shrink-0 text-[#505875] text-[13px]","tag":"p","text":"Registered"},
+{"id":"520:1054","css":"font-bold relative shrink-0 text-[#20243a] text-[30px]","tag":"p","text":"52"}]},
+{"id":"508:11260","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"Historical registrations"}]},
+{"id":"508:11261","name":"Statistics card","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px overflow-clip p-[20px] relative rounded-[12px]","tag":"div","children":[
+{"id":"508:11262","name":"Metric","css":"content-stretch flex flex-col gap-[4px] h-[60px] items-start leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap","tag":"div","children":[
+{"id":"520:1055","css":"font-medium relative shrink-0 text-[#505875] text-[13px]","tag":"p","text":"Attended"},
+{"id":"520:1056","css":"font-bold relative shrink-0 text-[#20243a] text-[30px]","tag":"p","text":"47"}]},
+{"id":"508:11263","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"90.4% attendance rate"}]},
+{"id":"508:11264","name":"Statistics card","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px overflow-clip p-[20px] relative rounded-[12px]","tag":"div","children":[
+{"id":"508:11265","name":"Metric","css":"content-stretch flex flex-col gap-[4px] h-[60px] items-start leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap","tag":"div","children":[
+{"id":"520:1057","css":"font-medium relative shrink-0 text-[#505875] text-[13px]","tag":"p","text":"Feedback received"},
+{"id":"520:1058","css":"font-bold relative shrink-0 text-[#20243a] text-[30px]","tag":"p","text":"32"}]},
+{"id":"508:11266","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"68.1% of attendees"}]},
+{"id":"508:11267","name":"Statistics card","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px overflow-clip p-[20px] relative rounded-[12px]","tag":"div","children":[
+{"id":"508:11268","name":"Metric","css":"content-stretch flex flex-col gap-[4px] h-[60px] items-start leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap","tag":"div","children":[
+{"id":"520:1059","css":"font-medium relative shrink-0 text-[#505875] text-[13px]","tag":"p","text":"Average rating"},
+{"id":"520:1060","css":"font-bold relative shrink-0 text-[#20243a] text-[30px]","tag":"p","text":"4.6 / 5"}]},
+{"id":"508:11269","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"From 32 submitted ratings"}]}]},
+{"id":"508:11270","name":"Performance charts","css":"content-stretch flex gap-[24px] items-start relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11271","name":"Registration build-up","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px p-[24px] relative rounded-[16px]","tag":"div","children":[
+{"id":"508:11272","css":"[word-break:break-word] font-bold leading-[normal] min-w-full not-italic relative shrink-0 text-[#20243a] text-[20px] w-[min-content]","tag":"p","text":"Registration build-up"},
+{"id":"508:11273","css":"[word-break:break-word] font-normal leading-[1.5] min-w-full not-italic relative shrink-0 text-[#697086] text-[13px] w-[min-content]","tag":"p","text":"Weekly registrations · 12 Sep–9 Oct 2026 · Total 52 students"},
+{"id":"508:11274","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] whitespace-nowrap","tag":"p","text":"Registrations (students)"},
+{"id":"508:11275","name":"Registration plot","css":"content-stretch flex gap-[16px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11276","name":"Vertical axis","css":"[word-break:break-word] content-stretch flex flex-col font-normal h-[180px] items-start justify-between leading-[normal] not-italic overflow-clip relative shrink-0 text-[#697086] text-[11px] w-[24px] whitespace-nowrap","tag":"div","children":[
+{"id":"508:11277","css":"relative shrink-0","tag":"p","text":"20"},
+{"id":"508:11278","css":"relative shrink-0","tag":"p","text":"15"},
+{"id":"508:11279","css":"relative shrink-0","tag":"p","text":"10"},
+{"id":"508:11280","css":"relative shrink-0","tag":"p","text":"5"},
+{"id":"508:11281","css":"relative shrink-0","tag":"p","text":"0"}]},
+{"id":"508:11282","name":"Registration bars","css":"border-[#e5e7eb] border-b border-l border-solid content-stretch flex flex-[1_0_0] gap-[32px] h-[180px] items-end min-w-px overflow-clip px-[20px] relative","tag":"div","children":[
+{"id":"508:11283","name":"Weekly registrations","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:11284","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[12px] whitespace-nowrap","tag":"p","text":"8"},
+{"id":"508:11285","name":"Bar","css":"bg-[#6254d9] h-[72px] relative rounded-tl-[6px] rounded-tr-[6px] shrink-0 w-full","tag":"div"}]},
+{"id":"508:11286","name":"Weekly registrations","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:11287","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[12px] whitespace-nowrap","tag":"p","text":"12"},
+{"id":"508:11288","name":"Bar","css":"bg-[#6254d9] h-[108px] relative rounded-tl-[6px] rounded-tr-[6px] shrink-0 w-full","tag":"div"}]},
+{"id":"508:11289","name":"Weekly registrations","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:11290","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[12px] whitespace-nowrap","tag":"p","text":"17"},
+{"id":"508:11291","name":"Bar","css":"bg-[#6254d9] h-[153px] relative rounded-tl-[6px] rounded-tr-[6px] shrink-0 w-full","tag":"div"}]},
+{"id":"508:11292","name":"Weekly registrations","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:11293","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[12px] whitespace-nowrap","tag":"p","text":"15"},
+{"id":"508:11294","name":"Bar","css":"bg-[#6254d9] h-[135px] relative rounded-tl-[6px] rounded-tr-[6px] shrink-0 w-full","tag":"div"}]}]}]},
+{"id":"508:11295","name":"Date axis","css":"[word-break:break-word] content-stretch flex font-normal gap-[32px] items-start leading-[normal] not-italic overflow-clip pl-[60px] pr-[20px] relative shrink-0 text-[#697086] text-[10px] text-center w-full","tag":"div","children":[
+{"id":"508:11296","css":"flex-[1_0_0] min-w-px relative","tag":"p","text":"12–18 Sep"},
+{"id":"508:11297","css":"flex-[1_0_0] min-w-px relative","tag":"p","text":"19–25 Sep"},
+{"id":"508:11298","css":"flex-[1_0_0] min-w-px relative","tag":"p","text":"26 Sep–2 Oct"},
+{"id":"508:11299","css":"flex-[1_0_0] min-w-px relative","tag":"p","text":"3–9 Oct"}]}]},
+{"id":"508:11300","name":"Event performance","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px p-[24px] relative rounded-[16px]","tag":"div","children":[
+{"id":"508:11301","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"Event performance"},
+{"id":"508:11302","css":"[word-break:break-word] font-normal leading-[1.5] not-italic relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"Students at each milestone · 9 Oct 2026"},
+{"id":"508:11303","name":"Performance chart","css":"content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11304","name":"Performance metric","css":"content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11305","name":"Metric label","css":"[word-break:break-word] content-stretch flex items-start justify-between leading-[normal] not-italic overflow-clip relative shrink-0 text-[#20243a] text-[13px] w-full whitespace-nowrap","tag":"div","children":[
+{"id":"508:11306","css":"font-normal relative shrink-0","tag":"p","text":"Registered"},
+{"id":"508:11307","css":"font-semibold relative shrink-0","tag":"p","text":"52"}]},
+{"id":"508:11308","name":"Track","css":"bg-[#f8f9fc] content-stretch flex h-[16px] items-start overflow-clip relative rounded-[4px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:11309","name":"Student count","css":"absolute bg-[#6254d9] h-[16px] left-0 right-[13.33%] rounded-[4px] top-0","tag":"div"}]}]},
+{"id":"508:11310","name":"Performance metric","css":"content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11311","name":"Metric label","css":"[word-break:break-word] content-stretch flex items-start justify-between leading-[normal] not-italic overflow-clip relative shrink-0 text-[#20243a] text-[13px] w-full whitespace-nowrap","tag":"div","children":[
+{"id":"508:11312","css":"font-normal relative shrink-0","tag":"p","text":"Attended"},
+{"id":"508:11313","css":"font-semibold relative shrink-0","tag":"p","text":"47"}]},
+{"id":"508:11314","name":"Track","css":"bg-[#f8f9fc] content-stretch flex h-[16px] items-start overflow-clip relative rounded-[4px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:11315","name":"Student count","css":"absolute bg-[#12b8a6] h-[16px] left-0 right-[21.67%] rounded-[4px] top-0","tag":"div"}]}]},
+{"id":"508:11316","name":"Performance metric","css":"content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11317","name":"Metric label","css":"[word-break:break-word] content-stretch flex items-start justify-between leading-[normal] not-italic overflow-clip relative shrink-0 text-[#20243a] text-[13px] w-full whitespace-nowrap","tag":"div","children":[
+{"id":"508:11318","css":"font-normal relative shrink-0","tag":"p","text":"Feedback received"},
+{"id":"508:11319","css":"font-semibold relative shrink-0","tag":"p","text":"32"}]},
+{"id":"508:11320","name":"Track","css":"bg-[#f8f9fc] content-stretch flex h-[16px] items-start overflow-clip relative rounded-[4px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:11321","name":"Student count","css":"absolute bg-[#6254d9] h-[16px] left-0 right-[46.67%] rounded-[4px] top-0","tag":"div"}]}]},
+{"id":"508:11322","name":"Count axis","css":"[word-break:break-word] content-stretch flex font-normal items-start justify-between leading-[normal] not-italic overflow-clip relative shrink-0 text-[#697086] text-[11px] w-full whitespace-nowrap","tag":"div","children":[
+{"id":"508:11323","css":"relative shrink-0","tag":"p","text":"0"},
+{"id":"508:11324","css":"relative shrink-0","tag":"p","text":"15"},
+{"id":"508:11325","css":"relative shrink-0","tag":"p","text":"30"},
+{"id":"508:11326","css":"relative shrink-0","tag":"p","text":"45"},
+{"id":"508:11327","css":"relative shrink-0","tag":"p","text":"60"}]},
+{"id":"508:11328","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] text-center w-full","tag":"p","text":"Students (count)"}]}]}]},
+{"id":"508:11329","name":"Feedback insights","css":"content-stretch flex gap-[24px] items-start relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11330","name":"Rating distribution","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col gap-[20px] items-start p-[24px] relative rounded-[16px] shrink-0 w-[408px]","tag":"div","children":[
+{"id":"508:11331","css":"[word-break:break-word] font-bold leading-[normal] min-w-full not-italic relative shrink-0 text-[#20243a] text-[20px] w-[min-content]","tag":"p","text":"Rating distribution"},
+{"id":"508:11332","name":"Average rating","css":"[word-break:break-word] content-stretch flex gap-[12px] items-center leading-[normal] not-italic overflow-clip relative shrink-0 whitespace-nowrap","tag":"div","children":[
+{"id":"508:11333","css":"font-bold relative shrink-0 text-[#20243a] text-[32px]","tag":"p","text":"4.6"},
+{"id":"508:11334","name":"Rating unit","css":"content-stretch flex flex-col gap-[4px] items-start overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"508:11335","css":"font-semibold relative shrink-0 text-[#20243a] text-[14px]","tag":"p","text":"out of 5"},
+{"id":"508:11336","css":"font-normal relative shrink-0 text-[#697086] text-[12px]","tag":"p","text":"32 responses"}]}]},
+{"id":"508:11337","name":"Rating row","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11338","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] w-[40px]","tag":"p","text":"5 star"},
+{"id":"508:11339","name":"Distribution track","css":"bg-[#f8f9fc] content-stretch flex flex-[1_0_0] h-[10px] items-start min-w-px overflow-clip relative rounded-[100px]","tag":"div","children":[
+{"id":"508:11340","name":"Response share","css":"absolute bg-[#6254d9] h-[10px] left-0 right-[31.25%] rounded-[100px] top-0","tag":"div"}]},
+{"id":"508:11341","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[13px] w-[24px]","tag":"p","text":"22"}]},
+{"id":"508:11342","name":"Rating row","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11343","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] w-[40px]","tag":"p","text":"4 star"},
+{"id":"508:11344","name":"Distribution track","css":"bg-[#f8f9fc] content-stretch flex flex-[1_0_0] h-[10px] items-start min-w-px overflow-clip relative rounded-[100px]","tag":"div","children":[
+{"id":"508:11345","name":"Response share","css":"absolute bg-[#6254d9] h-[10px] left-0 right-3/4 rounded-[100px] top-0","tag":"div"}]},
+{"id":"508:11346","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[13px] w-[24px]","tag":"p","text":"8"}]},
+{"id":"508:11347","name":"Rating row","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11348","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] w-[40px]","tag":"p","text":"3 star"},
+{"id":"508:11349","name":"Distribution track","css":"bg-[#f8f9fc] content-stretch flex flex-[1_0_0] h-[10px] items-start min-w-px overflow-clip relative rounded-[100px]","tag":"div","children":[
+{"id":"508:11350","name":"Response share","css":"absolute bg-[#6254d9] h-[10px] left-0 right-[93.75%] rounded-[100px] top-0","tag":"div"}]},
+{"id":"508:11351","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[13px] w-[24px]","tag":"p","text":"2"}]},
+{"id":"508:11352","name":"Rating row","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11353","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] w-[40px]","tag":"p","text":"2 star"},
+{"id":"508:11354","name":"Distribution track","css":"bg-[#f8f9fc] flex-[1_0_0] h-[10px] min-w-px relative rounded-[100px]","tag":"div"},
+{"id":"508:11355","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[13px] w-[24px]","tag":"p","text":"0"}]},
+{"id":"508:11356","name":"Rating row","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11357","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] w-[40px]","tag":"p","text":"1 star"},
+{"id":"508:11358","name":"Distribution track","css":"bg-[#f8f9fc] flex-[1_0_0] h-[10px] min-w-px relative rounded-[100px]","tag":"div"},
+{"id":"508:11359","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[13px] w-[24px]","tag":"p","text":"0"}]},
+{"id":"508:11360","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"}]},
+{"id":"508:11362","name":"What students shared","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px p-[24px] relative rounded-[16px]","tag":"div","children":[
+{"id":"508:11363","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"What students shared"},
+{"id":"508:11364","css":"[word-break:break-word] font-normal leading-[1.5] not-italic relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"3 recent comments · 32 responses"},
+{"id":"508:11365","name":"Student review","css":"content-stretch flex flex-col gap-[12px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11366","name":"Review metadata","css":"content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11367","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Priya Nair"},
+{"id":"508:11368","name":"Status badge","css":"bg-[#eeeafe] content-stretch flex items-center justify-center overflow-clip px-[4px] py-[6px] relative rounded-[100px] shrink-0","tag":"div","children":[
+{"id":"520:1061","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#505875] text-[11px] whitespace-nowrap","tag":"p","text":"5 / 5"}]}]},
+{"id":"508:11369","css":"[word-break:break-word] font-normal leading-[1.6] min-w-full not-italic relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"The budgeting examples were easy to follow. I left with a plan I could actually use."},
+{"id":"508:11370","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] whitespace-nowrap","tag":"p","text":"10 Oct 2026 · Workshop attendee"},
+{"id":"508:11371","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"}]},
+{"id":"508:11372","name":"Student review","css":"content-stretch flex flex-col gap-[12px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11373","name":"Review metadata","css":"content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11374","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Daniel Lim"},
+{"id":"508:11375","name":"Status badge","css":"bg-[#eeeafe] content-stretch flex items-center justify-center overflow-clip px-[4px] py-[6px] relative rounded-[100px] shrink-0","tag":"div","children":[
+{"id":"520:1062","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#505875] text-[11px] whitespace-nowrap","tag":"p","text":"5 / 5"}]}]},
+{"id":"508:11376","css":"[word-break:break-word] font-normal leading-[1.6] min-w-full not-italic relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"The Q&A made investing feel less intimidating. More small-group practice next time would be great."},
+{"id":"508:11377","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] whitespace-nowrap","tag":"p","text":"10 Oct 2026 · Workshop attendee"},
+{"id":"508:11378","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"}]},
+{"id":"508:11379","name":"Student review","css":"content-stretch flex flex-col gap-[12px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11380","name":"Review metadata","css":"content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:11381","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Sofia Rahman"},
+{"id":"508:11382","name":"Status badge","css":"bg-[#eeeafe] content-stretch flex items-center justify-center overflow-clip px-[4px] py-[6px] relative rounded-[100px] shrink-0","tag":"div","children":[
+{"id":"520:1063","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#505875] text-[11px] whitespace-nowrap","tag":"p","text":"4 / 5"}]}]},
+{"id":"508:11383","css":"[word-break:break-word] font-normal leading-[1.6] min-w-full not-italic relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Clear explanations and a welcoming team. A little more time for the worksheet would help."},
+{"id":"508:11384","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] whitespace-nowrap","tag":"p","text":"10 Oct 2026 · Workshop attendee"},
+{"id":"508:11385","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"}]}]}]}]}]}]}]}

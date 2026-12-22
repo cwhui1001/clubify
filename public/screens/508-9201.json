@@ -1,0 +1,146 @@
+
+{"id":"508:9201","name":"CLUB-05 / Proposal Approved","css":"bg-[#f8f9fc] content-stretch flex flex-col items-start relative size-full","tag":"div","children":[
+{"id":"508:9202","name":"Header","css":"bg-white border-[#e5e7eb] border-b border-solid content-stretch flex h-[88px] items-center justify-between overflow-clip px-[32px] relative shrink-0 w-full","tag":"div","children":[
+{"id":"520:188","name":"University identity","css":"content-stretch flex gap-[72px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:189","name":"Clubify brand","css":"content-stretch flex gap-[10px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:190","name":"Brand mark","css":"relative shrink-0 size-[36px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"e0264deff1ee4c82.svg"}]},
+{"id":"520:192","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[26px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"520:193","name":"Portal context","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"520:194","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"520:195","name":"Divider","css":"bg-[#e5e7eb] h-[18px] relative shrink-0 w-px","tag":"div"},
+{"id":"520:196","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] whitespace-nowrap","tag":"p","text":"Committee portal"}]}]},
+{"id":"520:197","name":"Account controls","css":"content-stretch flex gap-[12px] h-[40px] items-center justify-end overflow-clip relative shrink-0 w-[258px]","tag":"div","children":[
+{"id":"520:198","name":"Avatar","css":"bg-[#f0eeff] content-stretch flex items-center justify-center overflow-clip relative rounded-[20px] shrink-0 size-[40px]","tag":"div","children":[
+{"id":"520:199","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] whitespace-nowrap","tag":"p","text":"JL"}]},
+{"id":"520:200","name":"Account identity","css":"[word-break:break-word] content-stretch flex flex-col gap-[2px] h-[40px] items-start justify-center leading-[normal] not-italic overflow-clip relative shrink-0 w-[148px] whitespace-nowrap","tag":"div","children":[
+{"id":"520:201","css":"font-semibold relative shrink-0 text-[#20243a] text-[14px]","tag":"p","text":"Jamie Lee"},
+{"id":"520:202","css":"font-normal relative shrink-0 text-[#505875] text-[12px]","tag":"p","text":"Event Director"}]},
+{"id":"520:203","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#505875] text-[14px] whitespace-nowrap","tag":"p","text":"▾"}]}]},
+{"id":"508:9203","name":"Portal body","css":"content-stretch flex items-start min-h-[992px] overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9204","name":"Sidebar","css":"bg-white border-[#e5e7eb] border-r border-solid content-stretch flex flex-col items-start justify-between min-h-[992px] overflow-clip pb-[24px] pt-[32px] px-[16px] relative self-stretch shrink-0 w-[240px]","tag":"div","children":[
+{"id":"508:9205","name":"Navigation","css":"content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9207","name":"Club identity","css":"content-stretch flex gap-[10px] items-center overflow-clip py-[16px] relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9208","name":"Club mark","css":"bg-[#27234e] content-stretch flex items-center justify-center overflow-clip relative rounded-[10px] shrink-0 size-[40px]","tag":"div","children":[
+{"id":"508:9209","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[11px] text-white whitespace-nowrap","tag":"p","text":"SBIS"}]},
+{"id":"508:9210","css":"[word-break:break-word] flex-[1_0_0] font-semibold leading-[normal] min-w-px not-italic relative text-[#20243a] text-[12px]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"508:9211","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:7016","children":[
+{"id":"508:9212","name":"layout-dashboard","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"0ca2f9f12125d49f.svg"}]},
+{"id":"508:9214","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Dashboard"}]},
+{"id":"508:9215","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:10483","children":[
+{"id":"508:9216","name":"calendar-check","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7160a73744effee3.svg"}]},
+{"id":"508:9218","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"508:9219","name":"Navigation item","css":"bg-[#eeeafe] content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:7257","children":[
+{"id":"508:9220","name":"file-text","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1f1c4a2ebf0f5426.svg"}]},
+{"id":"508:9222","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Event Proposals"}]},
+{"id":"508:9223","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:11391","children":[
+{"id":"508:9224","name":"users-round","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7063f7e6c6c1fad3.svg"}]},
+{"id":"508:9226","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Participants"}]},
+{"id":"508:9227","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:12023","children":[
+{"id":"508:9228","name":"megaphone","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3eaafbe72c392064.svg"}]},
+{"id":"508:9230","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"508:9231","name":"Navigation item","css":"bg-white content-stretch flex gap-[12px] h-[48px] items-center overflow-clip px-[16px] relative rounded-[8px] shrink-0 w-full","tag":"a","to":"508:12504","children":[
+{"id":"508:9232","name":"building-2","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f2cd8bef180f3708.svg"}]},
+{"id":"508:9234","css":"[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#697086] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Club Profile"}]}]},
+{"id":"508:9235","name":"Sidebar support","css":"content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9236","name":"Committee guidance","css":"[word-break:break-word] bg-[#e2f7f3] content-stretch flex flex-col gap-[10px] items-start not-italic overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9237","css":"font-semibold leading-[normal] relative shrink-0 text-[#20243a] text-[14px] w-full","tag":"p","text":"Make campus happen."},
+{"id":"508:9238","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"Plan with purpose. Bring your community together."}]},
+{"id":"508:9239","name":"Help link","css":"content-stretch flex gap-[10px] items-start overflow-clip relative shrink-0","tag":"div","children":[
+{"id":"508:9240","name":"circle-help","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f29d78b170910c64.svg"}]},
+{"id":"508:9242","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] whitespace-nowrap","tag":"p","text":"Help & support"}]},
+{"id":"508:9243","name":"Sign out","css":"content-stretch flex gap-[10px] items-start overflow-clip relative shrink-0","tag":"a","to":"5:38450","children":[
+{"id":"508:9244","name":"log-out","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"a22576e2747b2d8f.svg"}]},
+{"id":"508:9246","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[13px] text-left whitespace-nowrap","tag":"p","text":"Sign out"}]}]}]},
+{"id":"508:9248","name":"Main Content","css":"content-stretch flex flex-[1_0_0] flex-col items-start justify-between min-h-[992px] min-w-px overflow-clip p-[32px] relative","tag":"div","children":[
+{"id":"508:9249","name":"Page content","css":"content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9250","name":"Back navigation","css":"content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0","tag":"a","to":"508:7257","children":[
+{"id":"508:9251","name":"arrow-left","css":"relative shrink-0 size-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dbd317e9720e7193.svg"}]},
+{"id":"508:9253","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Back to Event Proposals"}]},
+{"id":"508:9254","name":"Page Heading","css":"content-stretch flex items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9255","name":"Page introduction","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:9257","css":"font-bold leading-[normal] min-w-full relative shrink-0 text-[#20243a] text-[32px] w-[min-content]","tag":"p","text":"Proposal approved"},
+{"id":"508:9258","css":"font-normal leading-[1.6] min-w-full relative shrink-0 text-[#697086] text-[14px] w-[min-content]","tag":"p","text":"The plan is approved. Turn your proposal into an event students can discover."}]}]},
+{"id":"508:9259","name":"Success notice","css":"[word-break:break-word] bg-[#dff3e5] border-[#15803d] border-[1.5px] border-solid content-stretch flex flex-col gap-[5px] h-[77px] items-start justify-center leading-[normal] not-italic overflow-clip px-[20px] py-[12px] relative rounded-[10px] shrink-0 text-[#166534] w-full whitespace-nowrap","tag":"div","children":[
+{"id":"520:866","css":"font-semibold relative shrink-0 text-[16px]","tag":"p","text":"✓ Proposal approved"},
+{"id":"520:867","css":"font-normal relative shrink-0 text-[13px]","tag":"p","text":"You can now create and publish your event."}]},
+{"id":"508:9260","name":"Proposal detail layout","css":"content-stretch flex gap-[24px] items-start relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9261","name":"Proposal information","css":"content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px relative","tag":"div","children":[
+{"id":"508:9262","name":"The Finance Exchange 2026","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col gap-[20px] items-start p-[24px] relative rounded-[16px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9263","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"The Finance Exchange 2026"},
+{"id":"508:9264","name":"Proposal metadata","css":"content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9265","name":"Status badge","css":"bg-[#eaf7ee] content-stretch flex items-center justify-center overflow-clip px-[4px] py-[6px] relative rounded-[100px] shrink-0","tag":"div","children":[
+{"id":"520:868","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#1f6940] text-[11px] whitespace-nowrap","tag":"p","text":"Approved"}]},
+{"id":"508:9266","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Submitted 22 Oct 2026 · By Jamie Lee"}]},
+{"id":"508:9267","name":"Event Information","css":"content-stretch flex flex-col gap-[20px] items-start overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9268","name":"Form row","css":"[word-break:break-word] content-stretch flex gap-[20px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9269","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9270","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Event date"},
+{"id":"508:9271","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"20 Nov 2026"}]},
+{"id":"508:9272","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9273","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Time"},
+{"id":"508:9274","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"2:00–5:00 PM "}]}]},
+{"id":"508:9275","name":"Form row","css":"[word-break:break-word] content-stretch flex gap-[20px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9276","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9277","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Venue"},
+{"id":"508:9278","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"JC Hall, Sunway University"}]},
+{"id":"508:9279","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9280","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Expected participants / capacity"},
+{"id":"508:9281","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"120 participants"}]}]},
+{"id":"508:9282","name":"Form row","css":"[word-break:break-word] content-stretch flex gap-[20px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9283","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9284","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Category"},
+{"id":"508:9285","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Career & Networking"}]},
+{"id":"508:9286","name":"Information field","css":"content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative","tag":"div","children":[
+{"id":"508:9287","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Registration deadline"},
+{"id":"508:9288","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"18 Nov 2026"}]}]},
+{"id":"508:9289","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"},
+{"id":"508:9290","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9291","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Organising club"},
+{"id":"508:9292","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"508:9293","css":"[word-break:break-word] font-normal leading-[1.6] not-italic relative shrink-0 text-[#20243a] text-[14px] w-full","tag":"p","text":"Go beyond the headlines and explore how financial decisions shape our future. Join Sunway Business Investment Society for an afternoon of industry insights, practical conversations and meaningful connections with fellow students. All disciplines are welcome — no finance background needed."}]},
+{"id":"508:9294","name":"Uploaded file","css":"bg-[#f8f9fc] content-stretch flex gap-[12px] items-center overflow-clip p-[16px] relative rounded-[8px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9295","name":"file-text","css":"relative shrink-0 size-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1f1c4a2ebf0f5426.svg"}]},
+{"id":"508:9297","name":"File information","css":"[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start min-w-px not-italic overflow-clip relative","tag":"div","children":[
+{"id":"508:9298","css":"font-semibold leading-[normal] relative shrink-0 text-[#20243a] text-[14px] w-full","tag":"p","text":"SBIS_Finance_Exchange_2026_Proposal.pdf"},
+{"id":"508:9299","css":"font-normal leading-[1.5] relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"PDF · 1.8 MB · Uploaded 22 Oct 2026"}]},
+{"id":"508:9300","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[13px] whitespace-nowrap","tag":"p","text":"View PDF"}]}]},
+{"id":"508:9301","name":"Proposal document","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col gap-[20px] items-start p-[24px] relative rounded-[16px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9302","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"Proposal document"},
+{"id":"508:9303","name":"Simulated document preview","css":"bg-[#f8f9fc] content-stretch flex flex-col gap-[12px] items-start overflow-clip p-[20px] relative rounded-[8px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9304","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#697086] text-[11px] whitespace-nowrap","tag":"p","text":"DOCUMENT PREVIEW · PAGE 1 OF 4"},
+{"id":"508:9305","name":"Proposal document","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[24px] relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9306","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[11px] whitespace-nowrap","tag":"p","text":"SBIS / EVENT PROPOSAL / 2026"},
+{"id":"508:9307","css":"[word-break:break-word] font-bold leading-[normal] min-w-full not-italic relative shrink-0 text-[#20243a] text-[20px] w-[min-content]","tag":"p","text":"The Finance Exchange 2026"},
+{"id":"508:9308","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"},
+{"id":"508:9309","css":"[word-break:break-word] font-normal leading-[1.5] min-w-full not-italic relative shrink-0 text-[#20243a] text-[13px] w-[min-content]","tag":"p","text":"Purpose: connect students with finance careers through industry exchange, live Q&A and peer networking."},
+{"id":"508:9310","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9311","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Proposed delivery"},
+{"id":"508:9312","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"20 Nov 2026 · 2:00–5:00 PM · JC Hall"}]},
+{"id":"508:9313","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9314","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Audience and capacity"},
+{"id":"508:9315","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"All disciplines · 120 expected participants"}]},
+{"id":"508:9316","css":"[word-break:break-word] font-normal leading-[1.5] min-w-full not-italic relative shrink-0 text-[#697086] text-[13px] w-[min-content]","tag":"p","text":"Contents: objectives · programme · venue arrangement · staffing and safety · budget"},
+{"id":"508:9317","css":"[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#697086] text-[10px] whitespace-nowrap","tag":"p","text":"Jamie Lee · Event Director"}]}]}]}]},
+{"id":"508:9318","name":"Review information","css":"content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-[328px]","tag":"div","children":[
+{"id":"508:9319","name":"Approval timeline","css":"bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col gap-[20px] items-start p-[24px] relative rounded-[16px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9320","css":"[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"Approval timeline"},
+{"id":"508:9321","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9322","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"22 Oct 2026 · 10:15 AM "},
+{"id":"508:9323","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Submitted by Jamie Lee"}]},
+{"id":"508:9324","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"},
+{"id":"508:9325","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9326","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"24 Oct 2026 · 3:30 PM "},
+{"id":"508:9327","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Approved by Taylor Wong"}]},
+{"id":"508:9328","css":"[word-break:break-word] font-normal leading-[1.5] not-italic relative shrink-0 text-[#697086] text-[13px] w-full","tag":"p","text":"Taylor Wong · Student LIFE"},
+{"id":"508:9329","name":"Divider","css":"bg-[#e5e7eb] h-px relative shrink-0 w-full","tag":"div"},
+{"id":"508:9330","name":"Information field","css":"[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9331","css":"font-normal relative shrink-0 text-[#697086] text-[12px] whitespace-nowrap","tag":"p","text":"Publication"},
+{"id":"508:9332","css":"font-medium min-w-full relative shrink-0 text-[#20243a] text-[14px] w-[min-content]","tag":"p","text":"Not created yet"}]}]},
+{"id":"508:9333","name":"What happens next?","css":"[word-break:break-word] bg-white border border-[#e5e7eb] border-solid content-stretch drop-shadow-[0px_4px_8px_#20243a08] flex flex-col gap-[20px] items-start not-italic p-[24px] relative rounded-[16px] shrink-0 w-full","tag":"div","children":[
+{"id":"508:9334","css":"font-bold leading-[normal] relative shrink-0 text-[#20243a] text-[20px] w-full","tag":"p","text":"What happens next?"},
+{"id":"508:9335","css":"font-normal leading-[1.6] relative shrink-0 text-[#697086] text-[14px] w-full","tag":"p","text":"Create your event from this approved proposal. A poster can help draft the event details; you remain in control of the final content."}]}]}]},
+{"id":"508:9336","name":"Action Buttons","css":"content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0 w-full","tag":"div","children":[
+{"id":"508:9337","name":"Create event","css":"bg-[#6254d9] border border-[#6254d9] border-solid content-stretch flex h-[48px] items-center justify-center overflow-clip px-[8px] relative rounded-[8px] shrink-0 w-[136px]","tag":"a","to":"508:9434","children":[
+{"id":"520:869","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[13px] text-left text-white whitespace-nowrap","tag":"p","text":"Create event"}]},
+{"id":"508:9338","name":"Back to proposals","css":"bg-white border border-[#e5e7eb] border-solid content-stretch flex h-[48px] items-center justify-center overflow-clip px-[8px] relative rounded-[8px] shrink-0 w-[176px]","tag":"a","to":"508:7257","children":[
+{"id":"520:870","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#6254d9] text-[13px] text-left whitespace-nowrap","tag":"p","text":"Back to proposals"}]}]}]}]}]}]}

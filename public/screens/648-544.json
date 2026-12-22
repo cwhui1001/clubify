@@ -1,0 +1,118 @@
+
+{"id":"648:544","name":"STU-13 / My Profile","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"648:545","name":"Header","css":"absolute bg-black border border-[#e5e7eb] border-solid h-[88px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"648:546","name":"University identity","css":"absolute h-[36px] left-[31px] overflow-clip top-[25px] w-[624px]","tag":"div","children":[
+{"id":"648:547","name":"Clubify brand","css":"absolute h-[36px] left-0 overflow-clip top-0 w-[138px]","tag":"div","children":[
+{"id":"648:548","name":"Brand mark","css":"absolute left-0 size-[36px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dc949445120e7bb5.svg"}]},
+{"id":"648:550","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[46px] not-italic text-[31px] text-white top-[2.5px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"648:551","name":"Portal context","css":"absolute h-[24px] left-[220px] overflow-clip top-[6px] w-[376px]","tag":"div","children":[
+{"id":"648:554","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[198px] not-italic text-[18px] text-white top-[-2px] whitespace-nowrap","tag":"p","text":"Student portal"}]}]},
+{"id":"648:552","css":"[word-break:break-word] absolute font-semibold h-[31px] leading-[normal] left-[242px] not-italic text-[#697086] text-[19px] top-[29px] w-[171px]","tag":"p","text":"Sunway University"},
+{"id":"648:555","name":"Account controls","css":"absolute h-[40px] left-[1145px] overflow-clip top-[23px] w-[262px]","tag":"div","children":[
+{"id":"648:556","name":"bell","css":"absolute left-0 size-[20px] top-[10px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"c99bc98473ad8a31.svg"}]},
+{"id":"648:558","name":"Divider","css":"absolute bg-[#e5e7eb] h-[32px] left-[40px] top-[4px] w-px","tag":"div"},
+{"id":"648:559","name":"Avatar","css":"absolute bg-[#eeeafe] left-[61px] overflow-clip rounded-[100px] size-[40px] top-0","tag":"div","children":[
+{"id":"648:560","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[11px] not-italic text-[#6254d9] text-[13px] top-[12px] whitespace-nowrap","tag":"p","text":"AT"}]},
+{"id":"648:561","name":"Account","css":"[word-break:break-word] absolute h-[36px] leading-[normal] left-[121px] not-italic overflow-clip top-[2px] w-[105px] whitespace-nowrap","tag":"div","children":[
+{"id":"648:562","css":"absolute font-semibold left-0 text-[14px] text-[color:var(--04a-\\/-participants-tab-1-indicator,#6254d9)] top-0","tag":"p","text":"Alex Tan"},
+{"id":"648:563","css":"absolute font-normal left-0 text-[12px] text-white top-[21px]","tag":"p","text":"Computer Science"}]},
+{"id":"648:564","name":"chevron-down","css":"absolute left-[246px] size-[16px] top-[12px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"648:566","name":"Portal body","css":"absolute h-[992px] left-0 overflow-clip top-[87px] w-[1440px]","tag":"div","children":[
+{"id":"648:567","name":"Sidebar","css":"absolute bg-[#2e2e2e] border border-[#e5e7eb] border-solid h-[992px] left-0 overflow-clip top-0 w-[232px]","tag":"div","children":[
+{"id":"648:568","name":"Navigation","css":"absolute h-[253px] left-[15px] overflow-clip top-[31px] w-[200px]","tag":"div","children":[
+{"id":"648:569","name":"Navigation spacing","css":"absolute h-[8px] left-0 top-[21px] w-px","tag":"div"},
+{"id":"648:570","name":"Discover Events","css":"absolute bg-[#2e2e2e] block h-[48px] left-0 overflow-clip rounded-[8px] top-[37px] w-[200px]","tag":"a","to":"220:1048","children":[
+{"id":"648:571","name":"compass","css":"absolute left-[16px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"2551e2efa2874fc7.svg"}]},
+{"id":"648:573","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[48px] not-italic text-[19px] text-left text-white top-[15.5px] whitespace-nowrap","tag":"p","text":"Discover Events"}]},
+{"id":"648:574","name":"My Events","css":"absolute bg-[#2e2e2e] block h-[48px] left-0 overflow-clip rounded-[8px] top-[93px] w-[200px]","tag":"a","to":"220:4765","children":[
+{"id":"648:575","name":"calendar-check","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"a0035f9bae6aa031.svg"}]},
+{"id":"648:577","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[19px] text-left text-white top-[15.5px] whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"648:578","name":"Announcements","css":"absolute bg-[#2e2e2e] block h-[48px] left-0 overflow-clip rounded-[8px] top-[149px] w-[200px]","tag":"a","to":"220:11678","children":[
+{"id":"648:579","name":"megaphone","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"d94a6499b660a8f6.svg"}]},
+{"id":"648:581","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[19px] text-left text-white top-[15.5px] whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"648:582","name":"My Profile","css":"absolute bg-[#eeeafe] h-[48px] left-0 overflow-clip rounded-[8px] top-[205px] w-[200px]","tag":"div","children":[
+{"id":"648:583","name":"user-round","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"8736513505f73160.svg"}]},
+{"id":"648:585","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[46px] not-italic text-[#6254d9] text-[19px] top-[15.5px] whitespace-nowrap","tag":"p","text":"My Profile"}]}]},
+{"id":"648:586","name":"Sidebar support","css":"absolute h-[233px] left-[15px] overflow-clip top-[734px] w-[232px]","tag":"div","children":[
+{"id":"648:587","name":"Campus note","css":"[word-break:break-word] absolute bg-[#e2f7f3] font-normal h-[113px] left-0 not-italic overflow-clip rounded-[12px] top-0 w-[200px]","tag":"div","children":[
+{"id":"648:588","css":"absolute leading-[normal] left-[16px] text-[#20243a] text-[14px] top-[16px] w-[168px]","tag":"p","text":"Make campus yours."},
+{"id":"648:589","css":"absolute leading-[1.5] left-[16px] text-[#697086] text-[12px] top-[43px] w-[168px]","tag":"p","text":"Meet your people. Try something new. Start with an event."}]},
+{"id":"648:590","name":"Support link","css":"absolute h-[28px] left-0 overflow-clip top-[137px] w-[200px]","tag":"div","children":[
+{"id":"648:591","name":"Icon","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"5fee826a115c1d83.svg"}]},
+{"id":"648:592","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[18px] text-white top-0 w-[172px]","tag":"p","text":"Help & support"}]},
+{"id":"648:593","name":"Support link","css":"absolute h-[30px] left-0 overflow-clip top-[179px] w-[175px]","tag":"div","children":[
+{"id":"648:594","name":"Icon","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute inset-[-4.17%_-5.89%_-4.17%_-4.17%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"1f8d8a56c0037e68.svg"}]}]},
+{"id":"648:595","name":"Label","css":"[word-break:break-word] absolute block font-normal leading-[0] left-[40px] not-italic text-[18px] text-white top-0 whitespace-nowrap","tag":"a","to":"5:38450","children":[{"css":"leading-[normal]","tag":"p","text":"Sign out"}]}]}]}]},
+{"id":"648:596","name":"Main content","css":"absolute bg-[#262626] h-[992px] left-[232px] overflow-clip top-0 w-[1208px]","tag":"div","children":[
+{"id":"648:597","name":"Page content","css":"absolute h-[929px] left-[32px] overflow-clip top-[32px] w-[1144px]","tag":"div","children":[
+{"id":"648:598","name":"Page heading","css":"absolute h-[86px] left-0 overflow-clip top-0 w-[1144px]","tag":"div","children":[
+{"id":"648:599","name":"Page introduction","css":"absolute h-[86px] left-0 overflow-clip top-0 w-[1014px]","tag":"div","children":[
+{"id":"648:600","css":"[word-break:break-word] absolute font-bold leading-[normal] left-0 not-italic text-[37px] text-white top-[21px] w-[996px]","tag":"p","text":"My Profile"}]},
+{"id":"648:601","name":"Action button","css":"absolute bg-[#6254d9] block border border-[#6254d9] border-solid h-[48px] left-[996px] overflow-clip rounded-[8px] top-[19px] w-[148px]","tag":"a","to":"220:12795","children":[
+{"id":"648:602","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[27px] not-italic text-[19px] text-left text-white top-[14.5px] whitespace-nowrap","tag":"p","text":"Edit Profile"}]}]},
+{"id":"648:603","name":"Profile overview","css":"absolute bg-[#696969] border border-solid border-white h-[160px] left-0 overflow-clip rounded-[16px] top-[114px] w-[1144px]","tag":"div","children":[
+{"id":"648:604","name":"Student avatar","css":"absolute bg-[#eeeafe] left-[31px] overflow-clip rounded-[100px] size-[96px] top-[31px]","tag":"div","children":[
+{"id":"648:605","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[26.5px] not-italic text-[#6254d9] text-[32px] top-[28.5px] whitespace-nowrap","tag":"p","text":"AT"}]},
+{"id":"648:606","name":"Student identity","css":"[word-break:break-word] absolute h-[91px] leading-[normal] left-[151px] not-italic overflow-clip top-[36px] w-[819px]","tag":"div","children":[
+{"id":"648:607","css":"absolute font-bold left-0 text-[31px] text-white top-0 whitespace-nowrap","tag":"p","text":"Alex Tan"},
+{"id":"648:608","css":"absolute font-normal left-0 text-[#a3a3a3] text-[20px] top-[41px] whitespace-nowrap","tag":"p","text":"Computer Science · Sunway University"},
+{"id":"648:609","css":"absolute font-normal h-[28px] left-0 text-[#a3a3a3] text-[18px] top-[69.5px] w-[68px]","tag":"p","text":"STU001"}]},
+{"id":"648:610","name":"Account role","css":"absolute bg-[#eaf7ee] h-[27px] left-[951px] overflow-clip rounded-[100px] top-[66px] w-[160px]","tag":"div","children":[
+{"id":"648:611","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#157a39] text-[17px] top-[6px] whitespace-nowrap","tag":"p","text":"Student account"}]}]},
+{"id":"648:612","name":"Profile details layout","css":"absolute h-[473px] left-0 overflow-clip top-[302px] w-[1144px]","tag":"div","children":[
+{"id":"648:613","name":"Personal information","css":"[word-break:break-word] absolute bg-[#696969] border border-solid border-white h-[473px] left-0 not-italic overflow-clip rounded-[16px] top-0 w-[736px]","tag":"div","children":[
+{"id":"648:614","css":"absolute font-bold leading-[normal] left-[27px] text-[27px] text-white top-[27px] whitespace-nowrap","tag":"p","text":"Personal information"},
+{"id":"648:615","css":"absolute font-normal leading-[1.6] left-[27px] text-[#a3a3a3] text-[19px] top-[78px] w-[680px]","tag":"p","text":"The details associated with your student portal account."},
+{"id":"648:616","name":"Information row","css":"absolute h-[62px] leading-[normal] left-[27px] overflow-clip top-[124px] w-[680px]","tag":"div","children":[
+{"id":"648:617","name":"Information field","css":"absolute border border-solid border-white h-[62px] left-0 overflow-clip top-0 w-[328px]","tag":"div","children":[
+{"id":"648:618","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Full name"},
+{"id":"648:619","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[328px]","tag":"p","text":"Alex Tan"}]},
+{"id":"648:620","name":"Information field","css":"absolute border border-solid border-white h-[62px] left-[352px] overflow-clip top-0 w-[328px]","tag":"div","children":[
+{"id":"648:621","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Student ID"},
+{"id":"648:622","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[328px]","tag":"p","text":"STU001"}]}]},
+{"id":"648:623","name":"Information field","css":"absolute border border-solid border-white h-[62px] leading-[normal] left-[27px] overflow-clip top-[210px] w-[680px]","tag":"div","children":[
+{"id":"648:624","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Email address"},
+{"id":"648:625","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[680px]","tag":"p","text":"alex.student@example.com"}]},
+{"id":"648:626","name":"Information row","css":"absolute h-[62px] leading-[normal] left-[27px] overflow-clip top-[296px] w-[680px]","tag":"div","children":[
+{"id":"648:627","name":"Information field","css":"absolute border border-solid border-white h-[62px] left-0 overflow-clip top-0 w-[328px]","tag":"div","children":[
+{"id":"648:628","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Programme"},
+{"id":"648:629","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[328px]","tag":"p","text":"Computer Science"}]},
+{"id":"648:630","name":"Information field","css":"absolute border border-solid border-white h-[62px] left-[352px] overflow-clip top-0 w-[328px]","tag":"div","children":[
+{"id":"648:631","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Institution"},
+{"id":"648:632","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[328px]","tag":"p","text":"Sunway University"}]}]},
+{"id":"648:633","name":"Information field","css":"absolute border border-solid border-white h-[62px] leading-[normal] left-[27px] overflow-clip top-[382px] w-[680px]","tag":"div","children":[
+{"id":"648:634","css":"absolute font-normal left-[-1px] text-[#a3a3a3] text-[17px] top-[-1px] whitespace-nowrap","tag":"p","text":"Portal role"},
+{"id":"648:635","css":"absolute font-medium left-[-1px] text-[19px] text-white top-[24px] w-[680px]","tag":"p","text":"Student"}]}]},
+{"id":"648:636","name":"Account guidance","css":"absolute h-[623px] left-[760px] overflow-clip top-0 w-[384px]","tag":"div","children":[
+{"id":"648:637","name":"Your information","css":"absolute bg-[#696969] border border-solid border-white h-[144px] left-0 overflow-clip rounded-[16px] top-[167px] w-[384px]","tag":"div","children":[
+{"id":"648:638","name":"translate","css":"absolute left-[75px] size-[24px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7f5fa6bd2d015a26.svg"}]},
+{"id":"648:639","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[70px] not-italic text-[18px] text-white top-[23px] whitespace-nowrap","tag":"p","text":"Language"},
+{"id":"648:640","name":"translate","css":"absolute h-[29px] left-[24px] top-[19px] w-[30px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"ac69831c332f9455.svg"}]},
+{"id":"648:641","name":"Input","css":"absolute bg-[#696969] border border-solid border-white h-[33px] left-[33px] overflow-clip rounded-[8px] top-[78px] w-[318px]","tag":"div","children":[
+{"id":"648:642","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[13px] not-italic text-[14px] text-white top-[7px] w-[652px]","tag":"p","text":"English"},
+{"id":"648:643","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"bc9d4fd049e80d7a.svg"}]}]}]},
+{"id":"648:644","name":"Your information","css":"absolute bg-[#696969] border border-solid border-white h-[144px] left-0 overflow-clip rounded-[16px] top-0 w-[384px]","tag":"div","children":[
+{"id":"648:640","name":"translate","css":"absolute left-[75px] size-[24px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7f5fa6bd2d015a26.svg"}]},
+{"id":"648:646","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[70px] not-italic text-[18px] text-white top-[23px] whitespace-nowrap","tag":"p","text":"Text Size"},
+{"id":"648:647","name":"translate","css":"absolute h-[29px] left-[24px] top-[19px] w-[30px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"32c59e48d09eeab8.svg"}]},
+{"id":"648:648","name":"Input","css":"absolute bg-[#696969] border border-solid border-white h-[47px] left-[15px] overflow-clip rounded-[8px] top-[78px] w-[359px]","tag":"div","children":[
+{"id":"648:649","name":"Input","css":"absolute bg-[#696969] border border-solid border-white h-[33px] left-[4px] overflow-clip rounded-[8px] top-[6px] w-[100px]","tag":"div","children":[
+{"id":"648:650","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[calc(50%-20px)] not-italic text-[14px] text-white top-[7px] w-[40px]","tag":"p","text":"Small"},
+{"id":"648:651","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"51379de50865b167.svg"}]}]},
+{"id":"648:652","name":"Input","css":"absolute bg-[#696969] border border-solid border-white h-[33px] left-[129px] overflow-clip rounded-[8px] top-[6px] w-[100px]","tag":"div","to":"220:12686","children":[
+{"id":"648:653","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[calc(50%-30px)] not-italic text-[14px] text-white top-[7px] w-[61px]","tag":"p","text":"Medium"},
+{"id":"648:654","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"51379de50865b167.svg"}]}]},
+{"id":"648:655","name":"Input","css":"absolute bg-[#6254d9] border border-solid border-white h-[33px] left-[247px] overflow-clip rounded-[8px] top-[6px] w-[100px]","tag":"div","children":[
+{"id":"648:656","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[calc(50%-20px)] not-italic text-[14px] text-white top-[7px] w-[40px]","tag":"p","text":"Large"},
+{"id":"648:657","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"51379de50865b167.svg"}]}]}]},
+{"id":"648:658","name":"spellcheck","css":"absolute left-[24px] size-[36px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"39ec9c577eddf397.svg"}]}]}]}]}]},
+{"id":"648:660","name":"Your information","css":"absolute bg-[#696969] border border-solid border-white h-[144px] left-[793px] overflow-clip rounded-[16px] top-[666px] w-[384px]","tag":"div","children":[
+{"id":"648:643","name":"translate","css":"absolute left-[75px] size-[24px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7f5fa6bd2d015a26.svg"}]},
+{"id":"648:662","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[75px] not-italic text-[18px] text-white top-[23px] whitespace-nowrap","tag":"p","text":"Display"},
+{"id":"648:663","name":"wb_sunny","css":"absolute left-[31px] size-[32px] top-[18px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"61333e836ca18ac7.svg"}]},
+{"id":"648:664","name":"Input","css":"absolute bg-white block border border-solid border-white h-[33px] left-[37px] overflow-clip rounded-[8px] top-[80px] w-[128px]","tag":"a","to":"648:73","children":[
+{"id":"648:665","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[calc(50%-37px)] not-italic text-[14px] text-black text-left top-[7px] w-[83px]","tag":"p","text":"Light Mode"},
+{"id":"648:666","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"51379de50865b167.svg"}]}]},
+{"id":"648:667","name":"Input","css":"absolute bg-[#6254d9] border border-solid border-white h-[33px] left-[205px] overflow-clip rounded-[8px] top-[80px] w-[128px]","tag":"div","children":[
+{"id":"648:668","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[calc(50%-37px)] not-italic text-[14px] text-white top-[7px] w-[83px]","tag":"p","text":"Dark Mode"},
+{"id":"648:669","name":"expand_more","css":"absolute left-[287px] size-[24px] top-[4px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"51379de50865b167.svg"}]}]}]}]}]}]}

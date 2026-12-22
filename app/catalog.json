@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "5:38450",
+    "group": "auth",
+    "title": "AUTH-01.1 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "5:38534",
+    "group": "auth",
+    "title": "AUTH-02.1 / Login Error State",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "415:55",
+    "group": "auth",
+    "title": "AUTH-01.1 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "439:242",
+    "group": "auth",
+    "title": "AUTH-01.1 / Logging",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:268",
+    "group": "auth",
+    "title": "AUTH-01.2 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:317",
+    "group": "auth",
+    "title": "AUTH-02.2 / Login Error State",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:382",
+    "group": "auth",
+    "title": "AUTH-01.2 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:440",
+    "group": "auth",
+    "title": "AUTH-01.2 / Logging",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:524",
+    "group": "auth",
+    "title": "AUTH-01.3 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:573",
+    "group": "auth",
+    "title": "AUTH-02.3 / Login Error State",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:638",
+    "group": "auth",
+    "title": "AUTH-01.3 / Login and Role Selection",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "736:696",
+    "group": "auth",
+    "title": "AUTH-01.3 / Logging",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "754:1010",
+    "group": "auth",
+    "title": "AUTH-01 / Logging",
+    "section": "02 — Authentication",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:1048",
+    "group": "student",
+    "title": "STU-01 / Discover Events",
+    "section": "01 · Events / Search and filter",
+    "height": 1997,
+    "hidden": false
+  },
+  {
+    "id": "220:1421",
+    "group": "student",
+    "title": "STU / Search events",
+    "section": "01 · Events / Search and filter",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:1488",
+    "group": "student",
+    "title": "STU / Search results",
+    "section": "01 · Events / Search and filter",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:1863",
+    "group": "student",
+    "title": "STU / Search results · Sports & Recreation",
+    "section": "01 · Events / Search and filter",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:2238",
+    "group": "student",
+    "title": "STU / No search matches",
+    "section": "01 · Events / Search and filter",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:2616",
+    "group": "student",
+    "title": "STU / Sports & Recreation events",
+    "section": "01 · Events / Search and filter",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:2992",
+    "group": "student",
+    "title": "STU / Pickleball event details",
+    "section": "01 · Events / Pickleball registration",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3058",
+    "group": "student",
+    "title": "STU / Confirm pickleball registration",
+    "section": "01 · Events / Pickleball registration",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3125",
+    "group": "student",
+    "title": "STU / Pickleball registration successful",
+    "section": "01 · Events / Pickleball registration",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3191",
+    "group": "student",
+    "title": "STU / My Events with pickleball registration",
+    "section": "01 · Events / Pickleball registration",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3269",
+    "group": "student",
+    "title": "STU / Discover after pickleball registration",
+    "section": "01 · Events / Pickleball registration",
+    "height": 1997,
+    "hidden": false
+  },
+  {
+    "id": "220:3643",
+    "group": "student",
+    "title": "STU / Confirm pickleball cancellation",
+    "section": "01 · Events / Pickleball cancellation",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3710",
+    "group": "student",
+    "title": "STU / Pickleball registration cancelled",
+    "section": "01 · Events / Pickleball cancellation",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:3777",
+    "group": "student",
+    "title": "STU / Discover after pickleball cancellation",
+    "section": "01 · Events / Pickleball cancellation",
+    "height": 1997,
+    "hidden": false
+  },
+  {
+    "id": "220:4151",
+    "group": "student",
+    "title": "STU-02 / Event Details",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1451,
+    "hidden": false
+  },
+  {
+    "id": "220:4342",
+    "group": "student",
+    "title": "STU-03 / Registration Confirmation",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1451,
+    "hidden": false
+  },
+  {
+    "id": "220:4564",
+    "group": "student",
+    "title": "STU-04 / Registration Successful",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1567,
+    "hidden": false
+  },
+  {
+    "id": "220:4765",
+    "group": "student",
+    "title": "STU-06 / My Events — Upcoming",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1465,
+    "hidden": false
+  },
+  {
+    "id": "220:4993",
+    "group": "student",
+    "title": "STU-07 / Cancellation Confirmation",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1465,
+    "hidden": false
+  },
+  {
+    "id": "220:5238",
+    "group": "student",
+    "title": "STU-08 / Registration Cancelled",
+    "section": "01 · Events / Finance Exchange registration and cancellation",
+    "height": 1302,
+    "hidden": false
+  },
+  {
+    "id": "220:5421",
+    "group": "student",
+    "title": "STU / Career & Networking events",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:5796",
+    "group": "student",
+    "title": "STU / Workshops events",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:6171",
+    "group": "student",
+    "title": "STU / Competitions events",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:6549",
+    "group": "student",
+    "title": "STU / Arts & Culture events",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:6924",
+    "group": "student",
+    "title": "STU / Community & Volunteering events",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1040,
+    "hidden": false
+  },
+  {
+    "id": "220:7299",
+    "group": "student",
+    "title": "STU-05 / Registration Full",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1554,
+    "hidden": false
+  },
+  {
+    "id": "220:7495",
+    "group": "student",
+    "title": "STU / Registration closed",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:7563",
+    "group": "student",
+    "title": "STU / Volleyball Friendly Match",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:7631",
+    "group": "student",
+    "title": "STU / Upcoming before registration",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1302,
+    "hidden": false
+  },
+  {
+    "id": "220:7813",
+    "group": "student",
+    "title": "STU / Resume & Interview Workshop",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:7881",
+    "group": "student",
+    "title": "STU / Cancel Resume & Interview Workshop",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:7948",
+    "group": "student",
+    "title": "STU / Cancelled Resume & Interview Workshop",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1302,
+    "hidden": false
+  },
+  {
+    "id": "220:8130",
+    "group": "student",
+    "title": "STU / Campus Photography Walk",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:8198",
+    "group": "student",
+    "title": "STU / Cancel Campus Photography Walk",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:8265",
+    "group": "student",
+    "title": "STU / Cancelled Campus Photography Walk",
+    "section": "01 · Events / Other filters and booking states",
+    "height": 1302,
+    "hidden": false
+  },
+  {
+    "id": "220:8448",
+    "group": "student",
+    "title": "STU-09 / My Events — Past",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1465,
+    "hidden": false
+  },
+  {
+    "id": "220:8651",
+    "group": "student",
+    "title": "STU-10 / Event Feedback",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:8777",
+    "group": "student",
+    "title": "STU / Rating required",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:8903",
+    "group": "student",
+    "title": "STU / Feedback rating 4",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:9029",
+    "group": "student",
+    "title": "STU / Feedback with comment · 4 stars",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:9155",
+    "group": "student",
+    "title": "STU / Feedback receipt with comment · 4 stars",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1262,
+    "hidden": false
+  },
+  {
+    "id": "220:9286",
+    "group": "student",
+    "title": "STU / Past events after feedback",
+    "section": "02 · Feedback / Demo flow",
+    "height": 1465,
+    "hidden": false
+  },
+  {
+    "id": "220:9490",
+    "group": "student",
+    "title": "STU / Feedback rating 1",
+    "section": "02 · Feedback / Other ratings and receipts",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:9747",
+    "group": "student",
+    "title": "STU / Feedback with comment · 1 stars",
+    "section": "02 · Feedback / Other ratings and receipts",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:10004",
+    "group": "student",
+    "title": "STU / Feedback rating 2",
+    "section": "02 · Feedback / Other ratings and receipts",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:10518",
+    "group": "student",
+    "title": "STU / Feedback rating 3",
+    "section": "02 · Feedback / Other ratings and receipts",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:11163",
+    "group": "student",
+    "title": "STU / Feedback rating 5",
+    "section": "02 · Feedback / Other ratings and receipts",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "588:309",
+    "group": "student",
+    "title": "STU / Feedback rating 6",
+    "section": "03 - Student Portal (NEW)",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "220:11678",
+    "group": "student",
+    "title": "STU-12 / Announcements",
+    "section": "03 · Announcements / List, detail and read states",
+    "height": 1483,
+    "hidden": false
+  },
+  {
+    "id": "220:11827",
+    "group": "student",
+    "title": "STU / Your next chapter starts with a club.",
+    "section": "03 · Announcements / List, detail and read states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:11892",
+    "group": "student",
+    "title": "STU / Announcement read · 1",
+    "section": "03 · Announcements / List, detail and read states",
+    "height": 1483,
+    "hidden": false
+  },
+  {
+    "id": "224:14435",
+    "group": "student",
+    "title": "STU / Announcement read · 2",
+    "section": "03 · Announcements / List, detail and read states",
+    "height": 1483,
+    "hidden": false
+  },
+  {
+    "id": "220:12041",
+    "group": "student",
+    "title": "STU / The Finance Exchange 2026 — registration is open",
+    "section": "03 · Announcements / List, detail and read states",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "220:12686",
+    "group": "student",
+    "title": "STU-13 / My Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "648:230",
+    "group": "student",
+    "title": "STU-13 / My Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "648:73",
+    "group": "student",
+    "title": "STU-13 / My Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "648:385",
+    "group": "student",
+    "title": "STU-13 / My Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "648:544",
+    "group": "student",
+    "title": "STU-13 / My Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "220:12795",
+    "group": "student",
+    "title": "STU-14 / Edit Profile",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1140,
+    "hidden": false
+  },
+  {
+    "id": "220:12914",
+    "group": "student",
+    "title": "STU / Profile email validation",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1140,
+    "hidden": false
+  },
+  {
+    "id": "220:13033",
+    "group": "student",
+    "title": "STU / Profile with updated email",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1140,
+    "hidden": false
+  },
+  {
+    "id": "220:13152",
+    "group": "student",
+    "title": "STU / Profile updated",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "220:13261",
+    "group": "student",
+    "title": "STU / Discard profile changes?",
+    "section": "04 · Profile / Edit, validate and save",
+    "height": 1000,
+    "hidden": false
+  },
+  {
+    "id": "479:468",
+    "group": "student",
+    "title": "STU-01 / Discover Events",
+    "section": "00 · Getting Started / Interactive Tutorial",
+    "height": 1997,
+    "hidden": false
+  },
+  {
+    "id": "483:881",
+    "group": "student",
+    "title": "STU-01 / Discover Events",
+    "section": "00 · Getting Started / Interactive Tutorial",
+    "height": 1997,
+    "hidden": false
+  },
+  {
+    "id": "504:43",
+    "group": "student",
+    "title": "STU-01 / Discover Events",
+    "section": "00 · Getting Started / Interactive Tutorial",
+    "height": 1500,
+    "hidden": false
+  },
+  {
+    "id": "504:108",
+    "group": "student",
+    "title": "STU-01 / Discover Events",
+    "section": "00 · Getting Started / Interactive Tutorial",
+    "height": 1500,
+    "hidden": false
+  },
+  {
+    "id": "508:6670",
+    "group": "committee",
+    "title": "04D / 01 / Upload poster",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:6717",
+    "group": "committee",
+    "title": "04D / 02 / Poster selected",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:6779",
+    "group": "committee",
+    "title": "04D / 03 / AI extraction in progress",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:6839",
+    "group": "committee",
+    "title": "04D / 04 / Review AI-filled information",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:6905",
+    "group": "committee",
+    "title": "04D / 05 / Confirm proposal",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:6976",
+    "group": "committee",
+    "title": "04D / 06 / Proposal submitted",
+    "section": "Previous linear poster-to-proposal demo",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:7016",
+    "group": "committee",
+    "title": "CLUB-01 / Dashboard",
+    "section": "01 · Workspace / Dashboard",
+    "height": 1186,
+    "hidden": false
+  },
+  {
+    "id": "508:7179",
+    "group": "committee",
+    "title": "Archive / Internal workflow index",
+    "section": "01 · Workspace / Dashboard",
+    "height": 1564,
+    "hidden": true
+  },
+  {
+    "id": "508:7257",
+    "group": "committee",
+    "title": "CLUB-02 / Event Proposals",
+    "section": "02 · Proposals / Browse and status filters",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:7453",
+    "group": "committee",
+    "title": "CLUB-02.1 / Event Proposals (Draft Filtered)",
+    "section": "02 · Proposals / Browse and status filters",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:7616",
+    "group": "committee",
+    "title": "CLUB-02.2 / Event Proposals (Pending Approval Filtered)",
+    "section": "02 · Proposals / Browse and status filters",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:7779",
+    "group": "committee",
+    "title": "CLUB-02.3 / Event Proposals (Approved Filtered)",
+    "section": "02 · Proposals / Browse and status filters",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:7942",
+    "group": "committee",
+    "title": "CLUB-02.4 / Event Proposals (Rejected Filtered)",
+    "section": "02 · Proposals / Browse and status filters",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:8106",
+    "group": "committee",
+    "title": "CLUB-03 / Submit Event Proposal · AI-assisted",
+    "section": "03 · Proposals / Create, save and submit",
+    "height": 1881,
+    "hidden": false
+  },
+  {
+    "id": "508:8358",
+    "group": "committee",
+    "title": "CLUB-03 / Finance Draft Saved",
+    "section": "03 · Proposals / Create, save and submit",
+    "height": 1805,
+    "hidden": false
+  },
+  {
+    "id": "508:8490",
+    "group": "committee",
+    "title": "CLUB-04 / Proposal Submitted",
+    "section": "03 · Proposals / Create, save and submit",
+    "height": 1556,
+    "hidden": false
+  },
+  {
+    "id": "508:8827",
+    "group": "committee",
+    "title": "CLUB-06 / Trading Simulation Lab Rejected",
+    "section": "04 · Proposals / Rejection, revision and approval",
+    "height": 1598,
+    "hidden": false
+  },
+  {
+    "id": "508:9076",
+    "group": "committee",
+    "title": "CLUB-03 / Revise Trading Proposal",
+    "section": "04 · Proposals / Rejection, revision and approval",
+    "height": 1669,
+    "hidden": false
+  },
+  {
+    "id": "508:9201",
+    "group": "committee",
+    "title": "CLUB-05 / Proposal Approved",
+    "section": "04 · Proposals / Rejection, revision and approval",
+    "height": 1548,
+    "hidden": false
+  },
+  {
+    "id": "508:9434",
+    "group": "committee",
+    "title": "CLUB-07 / AI Poster Upload",
+    "section": "05 · Poster / Upload and error recovery",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:9591",
+    "group": "committee",
+    "title": "CLUB-07 / Ready",
+    "section": "05 · Poster / Upload and error recovery",
+    "height": 1206,
+    "hidden": false
+  },
+  {
+    "id": "508:9739",
+    "group": "committee",
+    "title": "CLUB-07 / Extraction Failed",
+    "section": "05 · Poster / Upload and error recovery",
+    "height": 1087,
+    "hidden": false
+  },
+  {
+    "id": "508:9900",
+    "group": "committee",
+    "title": "CLUB-08 / AI Extraction Results",
+    "section": "06 · Publication / Review, confirm and preview",
+    "height": 1336,
+    "hidden": false
+  },
+  {
+    "id": "508:10029",
+    "group": "committee",
+    "title": "CLUB-09 / Publish Event Confirmation",
+    "section": "06 · Publication / Review, confirm and preview",
+    "height": 1336,
+    "hidden": false
+  },
+  {
+    "id": "837:32",
+    "group": "committee",
+    "title": "CLUB-10 / Event Published",
+    "section": "06 · Publication / Review, confirm and preview",
+    "height": 1480,
+    "hidden": false
+  },
+  {
+    "id": "508:10318",
+    "group": "committee",
+    "title": "CLUB-19 / Event Preview — The Finance Exchange 2026",
+    "section": "06 · Publication / Review, confirm and preview",
+    "height": 1480,
+    "hidden": false
+  },
+  {
+    "id": "508:10483",
+    "group": "committee",
+    "title": "CLUB-11 / My Events — Upcoming",
+    "section": "07 · Events / Upcoming, management and editing",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:10667",
+    "group": "committee",
+    "title": "CLUB-13 / The Finance Exchange 2026",
+    "section": "07 · Events / Upcoming, management and editing",
+    "height": 1623,
+    "hidden": false
+  },
+  {
+    "id": "508:10837",
+    "group": "committee",
+    "title": "CLUB-20 / Event Edit Prefilled",
+    "section": "07 · Events / Upcoming, management and editing",
+    "height": 2280,
+    "hidden": false
+  },
+  {
+    "id": "508:10967",
+    "group": "committee",
+    "title": "CLUB-12 / My Events — Past",
+    "section": "08 · Events / Past records and feedback",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:11184",
+    "group": "committee",
+    "title": "CLUB-15 / Finance Foundations Workshop",
+    "section": "08 · Events / Past records and feedback",
+    "height": 1441,
+    "hidden": false
+  },
+  {
+    "id": "508:11391",
+    "group": "committee",
+    "title": "CLUB-14 / Select Event - Sidebar Entry",
+    "section": "09 · Participants / Select event, manage and export",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:11600",
+    "group": "committee",
+    "title": "CLUB-14 / Participant Management",
+    "section": "09 · Participants / Select event, manage and export",
+    "height": 1608,
+    "hidden": false
+  },
+  {
+    "id": "508:11801",
+    "group": "committee",
+    "title": "CLUB-14 / Export Scope - All",
+    "section": "09 · Participants / Select event, manage and export",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:12023",
+    "group": "committee",
+    "title": "CLUB-16 / Announcements",
+    "section": "10 · Announcements / Create, publish and view",
+    "height": 1270,
+    "hidden": false
+  },
+  {
+    "id": "508:12141",
+    "group": "committee",
+    "title": "CLUB-17 / Create Announcement",
+    "section": "10 · Announcements / Create, publish and view",
+    "height": 1191,
+    "hidden": false
+  },
+  {
+    "id": "508:12249",
+    "group": "committee",
+    "title": "CLUB-17 / Publish Confirmation",
+    "section": "10 · Announcements / Create, publish and view",
+    "height": 1192,
+    "hidden": false
+  },
+  {
+    "id": "508:12384",
+    "group": "committee",
+    "title": "CLUB-22 / Notice Details",
+    "section": "10 · Announcements / Create, publish and view",
+    "height": 1080,
+    "hidden": false
+  },
+  {
+    "id": "508:12504",
+    "group": "committee",
+    "title": "CLUB-18 / Club Profile",
+    "section": "11 · Club profile / View and edit",
+    "height": 1255,
+    "hidden": false
+  },
+  {
+    "id": "508:12618",
+    "group": "committee",
+    "title": "CLUB-21 / Profile Edit Prefilled",
+    "section": "11 · Club profile / View and edit",
+    "height": 1152,
+    "hidden": false
+  },
+  {
+    "id": "624:14",
+    "group": "admin",
+    "title": "01 · Admin dashboard",
+    "section": "Admin Dashboard",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:100",
+    "group": "admin",
+    "title": "00 · University Admin sign-in",
+    "section": "Admin Dashboard",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "646:2",
+    "group": "admin",
+    "title": "01a · Admin dashboard / pending proposal notice",
+    "section": "Admin Dashboard",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:113",
+    "group": "admin",
+    "title": "02 · Approvals / approvals",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:218",
+    "group": "admin",
+    "title": "02 · Approvals / pending",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:302",
+    "group": "admin",
+    "title": "02 · Approvals / approved",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:372",
+    "group": "admin",
+    "title": "02 · Approvals / rejected",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:442",
+    "group": "admin",
+    "title": "02 · Approvals / changes",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:512",
+    "group": "admin",
+    "title": "02 · Approvals / searchInput",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:617",
+    "group": "admin",
+    "title": "02 · Approvals / search",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:694",
+    "group": "admin",
+    "title": "02 · Approvals / approvedUpdate",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:771",
+    "group": "admin",
+    "title": "02 · Approvals / rejectedUpdate",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:848",
+    "group": "admin",
+    "title": "02 · Approvals / changesUpdate",
+    "section": "Event Approvals-Filter/Search/Changes Update",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:926",
+    "group": "admin",
+    "title": "03 · Proposal / review",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:999",
+    "group": "admin",
+    "title": "03 · Proposal / view",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1068",
+    "group": "admin",
+    "title": "03 · Proposal / viewPastReject",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1137",
+    "group": "admin",
+    "title": "03 · Proposal / viewPastChanges",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1206",
+    "group": "admin",
+    "title": "03 · Proposal / approved'",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1281",
+    "group": "admin",
+    "title": "03 · Proposal / rejected",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1356",
+    "group": "admin",
+    "title": "03 · Proposal / changes",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1431",
+    "group": "admin",
+    "title": "03 · Proposal / PDF preview",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1487",
+    "group": "admin",
+    "title": "03 · Proposal / approveConfirm",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1567",
+    "group": "admin",
+    "title": "03 · Proposal / rejectReason",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1650",
+    "group": "admin",
+    "title": "03 · Proposal / rejectError",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1734",
+    "group": "admin",
+    "title": "03 · Proposal / rejectFilled",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1816",
+    "group": "admin",
+    "title": "03 · Proposal / rejectConfirm",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1897",
+    "group": "admin",
+    "title": "Request a correction",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:1944",
+    "group": "admin",
+    "title": "03 · Proposal / marketLocked",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:2011",
+    "group": "admin",
+    "title": "03 · Proposal / fitness",
+    "section": "Event Approvals-View/Review/Approved/Rejected/Changes",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:2079",
+    "group": "admin",
+    "title": "04 · Events / All",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2177",
+    "group": "admin",
+    "title": "04 · Events / Club",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:2251",
+    "group": "admin",
+    "title": "04 · Events / Status",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2325",
+    "group": "admin",
+    "title": "04 · Events / The Finance Exchange 2026",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2380",
+    "group": "admin",
+    "title": "04 · Events / Market Outlook Roundtable",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2435",
+    "group": "admin",
+    "title": "04 · Events / Campus Fitness Weekend",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2490",
+    "group": "admin",
+    "title": "04 · Events / Campus Photo Walk",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2545",
+    "group": "admin",
+    "title": "04 · Events / Night Run",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2600",
+    "group": "admin",
+    "title": "04 · Events / Title search",
+    "section": "Events-View/Filter/Search",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2667",
+    "group": "admin",
+    "title": "05 · Clubs / allClubs",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2741",
+    "group": "admin",
+    "title": "05 · Clubs / clubSearch",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2803",
+    "group": "admin",
+    "title": "05 · Clubs / clubDetail",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2860",
+    "group": "admin",
+    "title": "05 · Clubs / clubDetailFiltered",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:2917",
+    "group": "admin",
+    "title": "05 · Clubs / sportsClub",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:2973",
+    "group": "admin",
+    "title": "05 · Clubs / photoClub",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3029",
+    "group": "admin",
+    "title": "05 · Clubs / clubSaved",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3089",
+    "group": "admin",
+    "title": "05 · Clubs / clubSavedFiltered",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": true
+  },
+  {
+    "id": "624:3149",
+    "group": "admin",
+    "title": "05 · Clubs / clubEdit",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3202",
+    "group": "admin",
+    "title": "05 · Clubs / clubConfirm",
+    "section": "Club Management-View/Search/Edit",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3262",
+    "group": "admin",
+    "title": "06 · Announcements / announcements",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3319",
+    "group": "admin",
+    "title": "06 · Announcements / announcementDone",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3385",
+    "group": "admin",
+    "title": "Campus facilities update",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3432",
+    "group": "admin",
+    "title": "viewAnnouncement1",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3479",
+    "group": "admin",
+    "title": "06 · Announcements / blank",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3535",
+    "group": "admin",
+    "title": "06 · Announcements / error",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3593",
+    "group": "admin",
+    "title": "06 · Announcements / filled",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3649",
+    "group": "admin",
+    "title": "06 · Announcements / confirm",
+    "section": "Announcements-Create/View",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3713",
+    "group": "admin",
+    "title": "07 · Profile / view",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3768",
+    "group": "admin",
+    "title": "07 · Profile / edit",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3825",
+    "group": "admin",
+    "title": "07 · Profile / blank",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3882",
+    "group": "admin",
+    "title": "07 · Profile / error",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3940",
+    "group": "admin",
+    "title": "07 · Profile / saved",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  },
+  {
+    "id": "624:3998",
+    "group": "admin",
+    "title": "07 · Profile / Sign out",
+    "section": "Profile-Edit/LogOut",
+    "height": 920,
+    "hidden": false
+  }
+]

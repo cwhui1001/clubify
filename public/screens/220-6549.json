@@ -1,0 +1,128 @@
+
+{"id":"220:6549","name":"STU / Arts & Culture events","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"220:6550","name":"Header","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[88px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"220:6551","name":"University identity","css":"absolute h-[36px] left-[31px] overflow-clip top-[25px] w-[450px]","tag":"div","children":[
+{"id":"220:6552","name":"Clubify brand","css":"absolute h-[36px] left-0 overflow-clip top-0 w-[138px]","tag":"div","children":[
+{"id":"220:6553","name":"Brand mark","css":"absolute left-0 size-[36px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6dc2ae5385675ef2.svg"}]},
+{"id":"220:6555","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[46px] not-italic text-[#20243a] text-[26px] top-[2.5px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"220:6556","name":"Portal context","css":"absolute h-[18px] left-[210px] overflow-clip top-[9px] w-[240px]","tag":"div","children":[
+{"id":"220:6557","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-0 not-italic text-[#20243a] text-[14px] top-[0.5px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"220:6558","name":"Divider","css":"absolute bg-[#e5e7eb] h-[18px] left-[138px] top-0 w-px","tag":"div"},
+{"id":"220:6559","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[151px] not-italic text-[#697086] text-[13px] top-px whitespace-nowrap","tag":"p","text":"Student portal"}]}]},
+{"id":"220:6560","name":"Account controls","css":"absolute h-[40px] left-[1145px] overflow-clip top-[23px] w-[262px]","tag":"div","children":[
+{"id":"220:6561","name":"bell","css":"absolute block left-0 size-[20px] top-[10px]","tag":"a","to":"220:11678","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7a56208d721b0ba9.svg"}]},
+{"id":"220:6563","name":"Divider","css":"absolute bg-[#e5e7eb] h-[32px] left-[40px] top-[4px] w-px","tag":"div"},
+{"id":"220:6564","name":"Avatar","css":"absolute bg-[#eeeafe] left-[61px] overflow-clip rounded-[100px] size-[40px] top-0","tag":"div","children":[
+{"id":"220:6565","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[11px] not-italic text-[#6254d9] text-[13px] top-[12px] whitespace-nowrap","tag":"p","text":"AT"}]},
+{"id":"220:6566","name":"Account","css":"[word-break:break-word] absolute h-[36px] leading-[normal] left-[121px] not-italic overflow-clip top-[2px] w-[105px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:6567","css":"absolute font-semibold left-0 text-[#20243a] text-[14px] top-0","tag":"p","text":"Alex Tan"},
+{"id":"220:6568","css":"absolute font-normal left-0 text-[#697086] text-[12px] top-[21px]","tag":"p","text":"Computer Science"}]},
+{"id":"220:6569","name":"chevron-down","css":"absolute left-[246px] size-[16px] top-[12px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"220:6571","name":"Portal body","css":"absolute h-[952px] left-0 overflow-clip top-[88px] w-[1440px]","tag":"div","children":[
+{"id":"220:6572","name":"Sidebar","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[952px] left-0 overflow-clip top-0 w-[232px]","tag":"div","children":[
+{"id":"220:6573","name":"Navigation","css":"absolute h-[253px] left-[15px] overflow-clip top-[31px] w-[200px]","tag":"div","children":[
+{"id":"220:6575","name":"Navigation spacing","css":"absolute bg-white h-[8px] left-0 top-[21px] w-px","tag":"div"},
+{"id":"220:6576","name":"Navigation item","css":"absolute bg-[#eeeafe] block h-[48px] left-0 overflow-clip rounded-[8px] top-[37px] w-[200px]","tag":"a","to":"220:1048","children":[
+{"id":"220:6577","name":"compass","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6e3b790df2fa6d9d.svg"}]},
+{"id":"220:6579","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[46px] not-italic text-[#6254d9] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Discover Events"}]},
+{"id":"220:6580","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[93px] w-[200px]","tag":"a","to":"220:7631","children":[
+{"id":"220:6581","name":"calendar-check","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1c97c1afdced64b3.svg"}]},
+{"id":"220:6583","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"220:6584","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[149px] w-[200px]","tag":"a","to":"220:11678","children":[
+{"id":"220:6585","name":"megaphone","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"319118614f82359f.svg"}]},
+{"id":"220:6587","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"220:6588","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[205px] w-[200px]","tag":"a","to":"220:12686","children":[
+{"id":"220:6589","name":"user-round","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"294f22394813ad81.svg"}]},
+{"id":"220:6591","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Profile"}]}]},
+{"id":"220:6592","name":"Sidebar support","css":"absolute h-[233px] left-[15px] overflow-clip top-[694px] w-[200px]","tag":"div","children":[
+{"id":"220:6593","name":"Campus note","css":"[word-break:break-word] absolute bg-[#e2f7f3] font-normal h-[113px] left-0 not-italic overflow-clip rounded-[12px] top-0 w-[200px]","tag":"div","children":[
+{"id":"220:6596","css":"absolute leading-[normal] left-[16px] text-[#20243a] text-[14px] top-[16px] w-[168px]","tag":"p","text":"Make campus yours."},
+{"id":"220:6597","css":"absolute leading-[1.5] left-[16px] text-[#697086] text-[12px] top-[43px] w-[168px]","tag":"p","text":"Meet your people. Try something new. Start with an event."}]},
+{"id":"220:6598","name":"Help link","css":"absolute h-[18px] left-0 overflow-clip top-[137px] w-[144px]","tag":"div","children":[
+{"id":"220:6599","name":"circle-help","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"b408afe380e11a55.svg"}]},
+{"id":"220:6601","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] top-0 whitespace-nowrap","tag":"p","text":"Help & support"}]},
+{"id":"220:6602","name":"Sign out","css":"absolute block h-[18px] left-0 overflow-clip top-[179px] w-[103px]","tag":"a","to":"5:38450","children":[
+{"id":"220:6603","name":"log-out","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dbf0749056dd00e0.svg"}]},
+{"id":"220:6605","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] text-left top-0 whitespace-nowrap","tag":"p","text":"Sign out"}]}]}]},
+{"id":"220:6607","name":"Main Content","css":"absolute h-[1909px] left-[232px] overflow-clip top-0 w-[1208px]","tag":"div","children":[
+{"id":"220:6608","name":"Page Heading","css":"absolute h-[86px] left-[32px] overflow-clip top-[32px] w-[1144px]","tag":"div","children":[
+{"id":"220:6609","name":"Welcome","css":"[word-break:break-word] absolute h-[86px] leading-[normal] left-0 not-italic overflow-clip top-0 w-[432px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:6610","css":"absolute font-normal left-0 text-[#6254d9] text-[11px] top-0","tag":"p","text":"FIND YOUR NEXT MOMENT"},
+{"id":"220:6611","css":"absolute font-bold left-0 text-[#20243a] text-[32px] top-[21px]","tag":"p","text":"Good morning, Alex."},
+{"id":"220:6612","css":"absolute font-normal left-0 text-[#697086] text-[15px] top-[68px]","tag":"p","text":"A new skill, a new friend, a new favourite thing. It starts here."}]},
+{"id":"220:6613","name":"Badge","css":"absolute bg-[#edf0f5] h-[27px] left-[1030px] overflow-clip rounded-[100px] top-[29.5px] w-[114px]","tag":"div","children":[
+{"id":"220:6614","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#697086] text-[12px] top-[6px] whitespace-nowrap","tag":"p","text":"November 2026"}]}]},
+{"id":"220:6615","name":"Search and Filters","css":"absolute h-[104px] left-[32px] overflow-clip top-[146px] w-[1144px]","tag":"div","children":[
+{"id":"220:6616","name":"Search controls","css":"absolute h-[52px] left-0 overflow-clip top-0 w-[1144px]","tag":"div","children":[
+{"id":"220:6617","name":"Search input","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[52px] left-0 overflow-clip rounded-[8px] top-0 w-[981px]","tag":"a","to":"220:1421","children":[
+{"id":"220:6618","name":"search","css":"absolute left-[15px] size-[20px] top-[15px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"50a1901fa8e0c5c0.svg"}]},
+{"id":"220:6620","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[47px] not-italic text-[#697086] text-[14px] text-left top-[16.5px] whitespace-nowrap","tag":"p","text":"Search events, clubs or interests"}]},
+{"id":"220:6621","name":"Date filter","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[52px] left-[993px] overflow-clip rounded-[8px] top-0 w-[151px]","tag":"div","children":[
+{"id":"220:6622","name":"calendar-days","css":"absolute left-[15px] size-[20px] top-[15px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"4123c5bfae9b7d23.svg"}]},
+{"id":"220:6624","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[47px] not-italic text-[#20243a] text-[14px] top-[16.5px] whitespace-nowrap","tag":"p","text":"Any date"},
+{"id":"220:6625","name":"chevron-down","css":"absolute left-[118px] size-[16px] top-[17px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"220:6627","name":"Category filters","css":"absolute h-[36px] left-0 overflow-clip top-[68px] w-[1144px]","tag":"div","children":[
+{"id":"220:6628","name":"Category filter","css":"absolute bg-white block border border-[#6254d9] border-solid h-[36px] left-0 overflow-clip rounded-[100px] top-0 w-[86px]","tag":"a","to":"220:1048","children":[
+{"id":"220:6629","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"All Events"}]},
+{"id":"220:6630","name":"Category filter","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[36px] left-[94px] overflow-clip rounded-[100px] top-0 w-[142px]","tag":"a","to":"220:2616","children":[
+{"id":"220:6631","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"Sports & Recreation"}]},
+{"id":"220:6632","name":"Category filter","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[36px] left-[244px] overflow-clip rounded-[100px] top-0 w-[148px]","tag":"a","to":"220:5421","children":[
+{"id":"220:6633","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"Career & Networking"}]},
+{"id":"220:6634","name":"Category filter","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[36px] left-[400px] overflow-clip rounded-[100px] top-0 w-[93px]","tag":"a","to":"220:5796","children":[
+{"id":"220:6635","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"Workshops"}]},
+{"id":"220:6636","name":"Category filter","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[36px] left-[501px] overflow-clip rounded-[100px] top-0 w-[105px]","tag":"a","to":"220:6171","children":[
+{"id":"220:6637","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"Competitions"}]},
+{"id":"220:6638","name":"Category filter","css":"absolute bg-[#f0eeff] border border-[#e5e7eb] border-solid h-[36px] left-[614px] overflow-clip rounded-[100px] top-0 w-[109px]","tag":"div","children":[
+{"id":"220:6639","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#6254d9] text-[12px] top-[9.5px] whitespace-nowrap","tag":"p","text":"Arts & Culture"}]},
+{"id":"220:6640","name":"Category filter","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[36px] left-[731px] overflow-clip rounded-[100px] top-0 w-[181px]","tag":"a","to":"220:6924","children":[
+{"id":"220:6641","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[13px] not-italic text-[#20243a] text-[12px] text-left top-[9.5px] whitespace-nowrap","tag":"p","text":"Community & Volunteering"}]}]}]},
+{"id":"220:6680","name":"Upcoming events","css":"absolute h-[1175px] left-[32px] overflow-clip top-[290px] w-[1144px]","tag":"div","children":[
+{"id":"220:6681","name":"Section heading","css":"absolute h-[51px] left-0 overflow-clip top-0 w-[1144px]","tag":"div","children":[
+{"id":"220:6682","name":"Section title","css":"[word-break:break-word] absolute h-[51px] leading-[normal] left-0 not-italic overflow-clip top-0 w-[270px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:6683","css":"absolute font-bold left-0 text-[#20243a] text-[24px] top-0","tag":"p","text":"Upcoming events"},
+{"id":"220:6684","css":"absolute font-normal left-0 text-[#697086] text-[13px] top-[35px]","tag":"p","text":"1 matching event"}]},
+{"id":"220:6685","name":"Sort control","css":"absolute h-[16px] left-[954px] overflow-clip top-[17.5px] w-[190px]","tag":"div","children":[
+{"id":"220:6686","css":"[word-break:break-word] absolute font-normal leading-[normal] left-0 not-italic text-[#697086] text-[12px] top-[0.5px] whitespace-nowrap","tag":"p","text":"Sort by"},
+{"id":"220:6687","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[50px] not-italic text-[#20243a] text-[13px] top-0 whitespace-nowrap","tag":"p","text":"Date: soonest first"},
+{"id":"220:6688","name":"chevron-down","css":"absolute left-[174px] size-[16px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"220:6690","name":"Event Grid","css":"absolute h-[1052px] left-0 overflow-clip top-[71px] w-[1144px]","tag":"div","children":[
+{"id":"220:6691","name":"Event row","css":"absolute h-[514px] left-0 overflow-clip top-0 w-[1144px]","tag":"div"},
+{"id":"220:6805","name":"Event row","css":"absolute h-[514px] left-0 overflow-clip top-[538px] w-[1144px]","tag":"div"},
+{"id":"220:6878","name":"Event Card","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[514px] left-0 overflow-clip rounded-[16px] shadow-[0px_4px_16px_0px_#20243a08] top-0 w-[365.333px]","tag":"div","children":[
+{"id":"220:6879","name":"Poster container","css":"absolute h-[224px] left-[-1px] overflow-clip top-[-1px] w-[365.333px]","tag":"div","children":[
+{"id":"220:6880","name":"Event Poster","css":"absolute bg-[#815238] h-[200px] left-[12px] overflow-clip rounded-[12px] top-[12px] w-[341.333px]","tag":"div","children":[
+{"id":"220:6881","name":"Orbit","css":"absolute left-[173px] size-[220px] top-[58px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"897fd8322d693b62.svg"}]},
+{"id":"220:6882","name":"Orbit centre","css":"absolute left-[219px] size-[132px] top-[100px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"13c07894bd9a3259.svg"}]},
+{"id":"220:6883","name":"Viewfinder","css":"absolute h-[44px] left-[261px] top-[112px] w-[56px]","tag":"div","children":[{"css":"absolute inset-[-2.27%_-1.79%]","tag":"div","children":[{"css":"block max-w-none size-full","tag":"img","src":"d63332b176a81091.svg"}]}]},
+{"id":"220:6884","name":"Poster masthead","css":"[word-break:break-word] absolute font-normal h-[11px] leading-[normal] left-[20px] not-italic overflow-clip text-[#f4d3a8] text-[9px] top-[20px] w-[301.333px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:6885","css":"absolute left-0 top-0","tag":"p","text":"SUNWAY / CAMPUS SERIES"},
+{"id":"220:6886","css":"absolute left-[278.33px] top-0","tag":"p","text":"2026"}]},
+{"id":"220:6887","name":"Poster typography","css":"[word-break:break-word] absolute h-[74px] left-[20px] not-italic overflow-clip top-[62.5px] w-[301.333px]","tag":"div","children":[
+{"id":"220:6888","css":"absolute font-extrabold leading-[0] left-0 text-[28px] text-white top-0 w-[301.333px]","tag":"div","children":[{"css":"leading-[0.98] mb-0","tag":"p","text":"A FRESH"},{"css":"leading-[0.98]","tag":"p","text":"PERSPECTIVE."}]},
+{"id":"220:6889","css":"absolute font-semibold leading-[normal] left-0 text-[#f4d3a8] text-[8px] top-[64px] w-[301.333px]","tag":"p","text":"SLOW DOWN. LOOK CLOSER."}]},
+{"id":"220:6890","name":"Poster footer","css":"[word-break:break-word] absolute h-[12px] leading-[normal] left-[20px] not-italic overflow-clip text-[#f4d3a8] top-[168px] w-[301.333px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:6891","css":"absolute font-semibold left-0 text-[10px] top-0","tag":"p","text":"28 NOV 2026"},
+{"id":"220:6892","css":"absolute font-normal left-[206.33px] text-[9px] top-0","tag":"p","text":"SUNWAY UNIVERSITY"}]}]}]},
+{"id":"220:6893","name":"Event Information","css":"absolute h-[290px] left-[-1px] overflow-clip top-[223px] w-[365.333px]","tag":"div","children":[
+{"id":"220:6894","name":"Badge","css":"absolute bg-[#eeeafe] h-[27px] left-[20px] overflow-clip rounded-[100px] top-[4px] w-[102px]","tag":"div","children":[
+{"id":"220:6895","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#6254d9] text-[12px] top-[6px] whitespace-nowrap","tag":"p","text":"Arts & Culture"}]},
+{"id":"220:6896","css":"[word-break:break-word] absolute font-bold leading-[1.3] left-[20px] not-italic text-[#20243a] text-[18px] top-[43px] w-[325.333px]","tag":"p","text":"Campus Photography Walk"},
+{"id":"220:6897","css":"[word-break:break-word] absolute font-normal leading-[1.4] left-[20px] not-italic text-[#697086] text-[12px] top-[103px] w-[325.333px]","tag":"p","text":"Sunway Photography Club"},
+{"id":"220:6898","name":"Event metadata","css":"absolute h-[73px] left-[20px] overflow-clip top-[145px] w-[325.333px]","tag":"div","children":[
+{"id":"220:6899","name":"Event detail","css":"absolute h-[19px] left-0 overflow-clip top-0 w-[325.333px]","tag":"div","children":[
+{"id":"220:6900","name":"calendar-days","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f7bcc89392d24488.svg"}]},
+{"id":"220:6902","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[301.333px]","tag":"p","text":"28 Nov 2026"}]},
+{"id":"220:6903","name":"Event detail","css":"absolute h-[19px] left-0 overflow-clip top-[27px] w-[325.333px]","tag":"div","children":[
+{"id":"220:6904","name":"clock-3","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"ab85c5a40017297a.svg"}]},
+{"id":"220:6906","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[301.333px]","tag":"p","text":"8:30–10:30 AM MYT"}]},
+{"id":"220:6907","name":"Event detail","css":"absolute h-[19px] left-0 overflow-clip top-[54px] w-[325.333px]","tag":"div","children":[
+{"id":"220:6908","name":"map-pin","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"03d8949772c92f59.svg"}]},
+{"id":"220:6910","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[301.333px]","tag":"p","text":"Meet at University Foyer"}]}]},
+{"id":"220:6911","name":"Action Buttons","css":"absolute h-[40px] left-[20px] overflow-clip top-[230px] w-[325.333px]","tag":"div","children":[
+{"id":"220:6912","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-0 not-italic text-[#156548] text-[12px] top-[14.5px] whitespace-nowrap","tag":"p","text":"Registered"},
+{"id":"220:6913","name":"Action button","css":"absolute bg-[#eeeafe] block border border-[#eeeafe] border-solid h-[36px] left-[218.33px] overflow-clip rounded-[8px] top-[4px] w-[107px]","tag":"a","to":"220:8130","children":[
+{"id":"220:6914","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[13px] not-italic text-[#6254d9] text-[13px] text-left top-[9px] whitespace-nowrap","tag":"p","text":"View Details"}]}]}]}]}]},
+{"id":"220:6915","name":"End of results","css":"absolute h-[32px] left-0 overflow-clip top-[1143px] w-[1144px]","tag":"div","children":[
+{"id":"220:6918","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[403px] not-italic text-[#697086] text-[13px] top-[8px] whitespace-nowrap","tag":"p","text":"You’re all caught up. Your next campus story is waiting."}]}]},
+{"id":"220:6922","name":"Clear filters","css":"absolute bg-[#f0eeff] content-stretch flex h-[48px] items-center justify-center left-[970px] overflow-clip rounded-[10px] top-[206px] w-[150px]","tag":"a","to":"220:1048","children":[
+{"id":"220:6923","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#20243a] text-[14px] text-left whitespace-nowrap","tag":"p","text":"Clear filters"}]}]}]}]}

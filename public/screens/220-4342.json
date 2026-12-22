@@ -1,0 +1,195 @@
+
+{"id":"220:4342","name":"STU-03 / Registration Confirmation","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"220:4343","name":"Student portal","css":"absolute bg-[#f8f9fc] h-[1451px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"220:4344","name":"Header","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[88px] left-0 overflow-clip top-0 w-[1440px]","tag":"div","children":[
+{"id":"220:4345","name":"University identity","css":"absolute h-[36px] left-[31px] overflow-clip top-[25px] w-[450px]","tag":"div","children":[
+{"id":"220:4346","name":"Clubify brand","css":"absolute h-[36px] left-0 overflow-clip top-0 w-[138px]","tag":"div","children":[
+{"id":"220:4347","name":"Brand mark","css":"absolute left-0 size-[36px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6dc2ae5385675ef2.svg"}]},
+{"id":"220:4349","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[46px] not-italic text-[#20243a] text-[26px] top-[2.5px] whitespace-nowrap","tag":"p","text":"Clubify"}]},
+{"id":"220:4350","name":"Portal context","css":"absolute h-[18px] left-[210px] overflow-clip top-[9px] w-[240px]","tag":"div","children":[
+{"id":"220:4351","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-0 not-italic text-[#20243a] text-[14px] top-[0.5px] whitespace-nowrap","tag":"p","text":"Sunway University"},
+{"id":"220:4352","name":"Divider","css":"absolute bg-[#e5e7eb] h-[18px] left-[138px] top-0 w-px","tag":"div"},
+{"id":"220:4353","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[151px] not-italic text-[#697086] text-[13px] top-px whitespace-nowrap","tag":"p","text":"Student portal"}]}]},
+{"id":"220:4354","name":"Account controls","css":"absolute h-[40px] left-[1145px] overflow-clip top-[23px] w-[262px]","tag":"div","children":[
+{"id":"220:4355","name":"bell","css":"absolute block left-0 size-[20px] top-[10px]","tag":"a","to":"220:11678","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7a56208d721b0ba9.svg"}]},
+{"id":"220:4357","name":"Divider","css":"absolute bg-[#e5e7eb] h-[32px] left-[40px] top-[4px] w-px","tag":"div"},
+{"id":"220:4358","name":"Avatar","css":"absolute bg-[#eeeafe] left-[61px] overflow-clip rounded-[100px] size-[40px] top-0","tag":"div","children":[
+{"id":"220:4359","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[11px] not-italic text-[#6254d9] text-[13px] top-[12px] whitespace-nowrap","tag":"p","text":"AT"}]},
+{"id":"220:4360","name":"Account","css":"[word-break:break-word] absolute h-[36px] leading-[normal] left-[121px] not-italic overflow-clip top-[2px] w-[105px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4361","css":"absolute font-semibold left-0 text-[#20243a] text-[14px] top-0","tag":"p","text":"Alex Tan"},
+{"id":"220:4362","css":"absolute font-normal left-0 text-[#697086] text-[12px] top-[21px]","tag":"p","text":"Computer Science"}]},
+{"id":"220:4363","name":"chevron-down","css":"absolute left-[246px] size-[16px] top-[12px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"3e4ba48eca9282e6.svg"}]}]}]},
+{"id":"220:4365","name":"Portal body","css":"absolute h-[1363px] left-0 overflow-clip top-[88px] w-[1440px]","tag":"div","children":[
+{"id":"220:4366","name":"Sidebar","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[1363px] left-0 overflow-clip top-0 w-[232px]","tag":"div","children":[
+{"id":"220:4367","name":"Navigation","css":"absolute h-[253px] left-[15px] overflow-clip top-[31px] w-[200px]","tag":"div","children":[
+{"id":"220:4368","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-0 not-italic text-[#697086] text-[11px] top-0 w-[200px]","tag":"p","text":"YOUR CAMPUS, CONNECTED"},
+{"id":"220:4369","name":"Navigation spacing","css":"absolute bg-white h-[8px] left-0 top-[21px] w-px","tag":"div"},
+{"id":"220:4370","name":"Navigation item","css":"absolute bg-[#eeeafe] block h-[48px] left-0 overflow-clip rounded-[8px] top-[37px] w-[200px]","tag":"a","to":"220:1048","children":[
+{"id":"220:4371","name":"compass","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"6e3b790df2fa6d9d.svg"}]},
+{"id":"220:4373","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[46px] not-italic text-[#6254d9] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Discover Events"}]},
+{"id":"220:4374","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[93px] w-[200px]","tag":"a","to":"220:4765","children":[
+{"id":"220:4375","name":"calendar-check","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"1c97c1afdced64b3.svg"}]},
+{"id":"220:4377","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Events"}]},
+{"id":"220:4378","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[149px] w-[200px]","tag":"a","to":"220:11678","children":[
+{"id":"220:4379","name":"megaphone","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"319118614f82359f.svg"}]},
+{"id":"220:4381","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"Announcements"}]},
+{"id":"220:4382","name":"Navigation item","css":"absolute bg-white block h-[48px] left-0 overflow-clip rounded-[8px] top-[205px] w-[200px]","tag":"a","to":"220:12686","children":[
+{"id":"220:4383","name":"user-round","css":"absolute left-[14px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"294f22394813ad81.svg"}]},
+{"id":"220:4385","css":"[word-break:break-word] absolute font-medium leading-[normal] left-[46px] not-italic text-[#697086] text-[14px] text-left top-[15.5px] whitespace-nowrap","tag":"p","text":"My Profile"}]}]},
+{"id":"220:4386","name":"Sidebar support","css":"absolute h-[233px] left-[15px] overflow-clip top-[1105px] w-[200px]","tag":"div","children":[
+{"id":"220:4387","name":"Campus note","css":"[word-break:break-word] absolute bg-[#e2f7f3] font-normal h-[113px] left-0 not-italic overflow-clip rounded-[12px] top-0 w-[200px]","tag":"div","children":[
+{"id":"220:4390","css":"absolute leading-[normal] left-[16px] text-[#20243a] text-[14px] top-[16px] w-[168px]","tag":"p","text":"Make campus yours."},
+{"id":"220:4391","css":"absolute leading-[1.5] left-[16px] text-[#697086] text-[12px] top-[43px] w-[168px]","tag":"p","text":"Meet your people. Try something new. Start with an event."}]},
+{"id":"220:4392","name":"Help link","css":"absolute h-[18px] left-0 overflow-clip top-[137px] w-[144px]","tag":"div","children":[
+{"id":"220:4393","name":"circle-help","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"b408afe380e11a55.svg"}]},
+{"id":"220:4395","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] top-0 whitespace-nowrap","tag":"p","text":"Help & support"}]},
+{"id":"220:4396","name":"Sign out","css":"absolute block h-[18px] left-0 overflow-clip top-[179px] w-[103px]","tag":"a","to":"5:38450","children":[
+{"id":"220:4397","name":"log-out","css":"absolute left-[12px] size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"dbf0749056dd00e0.svg"}]},
+{"id":"220:4399","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[40px] not-italic text-[#697086] text-[13px] text-left top-0 whitespace-nowrap","tag":"p","text":"Sign out"}]}]}]},
+{"id":"220:4401","name":"Main Content","css":"absolute h-[1363px] left-[232px] overflow-clip top-0 w-[1208px]","tag":"div","children":[
+{"id":"220:4402","name":"Back navigation","css":"absolute h-[18px] left-[32px] overflow-clip top-[32px] w-[1144px]","tag":"div","children":[
+{"id":"220:4403","name":"arrow-left","css":"absolute left-0 size-[18px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"55e9bd42990028fa.svg"}]},
+{"id":"220:4405","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[28px] not-italic text-[#6254d9] text-[14px] top-[0.5px] whitespace-nowrap","tag":"p","text":"Back to Discover Events"},
+{"id":"220:4406","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[201px] not-italic text-[#697086] text-[12px] top-[1.5px] whitespace-nowrap","tag":"p","text":"/ Career & Networking"}]},
+{"id":"220:4407","name":"Page Heading","css":"absolute h-[112px] left-[32px] overflow-clip top-[78px] w-[1144px]","tag":"div","children":[
+{"id":"220:4408","name":"Event badges","css":"absolute h-[27px] left-0 overflow-clip top-0 w-[272px]","tag":"div","children":[
+{"id":"220:4409","name":"Badge","css":"absolute bg-[#eeeafe] h-[27px] left-0 overflow-clip rounded-[100px] top-0 w-[141px]","tag":"div","children":[
+{"id":"220:4410","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#6254d9] text-[12px] top-[6px] whitespace-nowrap","tag":"p","text":"Career & Networking"}]},
+{"id":"220:4411","name":"Badge","css":"absolute bg-[#eaf7ee] h-[27px] left-[149px] overflow-clip rounded-[100px] top-0 w-[123px]","tag":"div","children":[
+{"id":"220:4412","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#157a39] text-[12px] top-[6px] whitespace-nowrap","tag":"p","text":"Registration open"}]}]},
+{"id":"220:4413","css":"[word-break:break-word] absolute font-bold leading-[normal] left-0 not-italic text-[#20243a] text-[36px] top-[39px] w-[1144px]","tag":"p","text":"The Finance Exchange 2026"},
+{"id":"220:4414","name":"Organiser line","css":"absolute h-[17px] left-0 overflow-clip top-[95px] w-[362px]","tag":"div","children":[
+{"id":"220:4415","name":"users-round","css":"absolute left-0 size-[16px] top-[0.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f83700124159c9a8.svg"}]},
+{"id":"220:4417","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[24px] not-italic text-[#697086] text-[14px] top-0 whitespace-nowrap","tag":"p","text":"Organised by Sunway Business Investment Society"}]}]},
+{"id":"220:4418","name":"Event details layout","css":"absolute h-[1064px] left-[32px] overflow-clip top-[218px] w-[1144px]","tag":"div","children":[
+{"id":"220:4419","name":"Event Information","css":"absolute h-[1064px] left-0 overflow-clip top-0 w-[768px]","tag":"div","children":[
+{"id":"220:4420","name":"Event Poster","css":"absolute bg-[#27234e] h-[384px] left-0 overflow-clip rounded-[12px] top-0 w-[768px]","tag":"div","children":[
+{"id":"220:4421","name":"Orbit","css":"absolute left-[500px] size-[320px] top-[142px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"86ed295e1dc0805d.svg"}]},
+{"id":"220:4422","name":"Orbit centre","css":"absolute left-[560px] size-[218px] top-[198px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"35ad85d1b5f4d5fc.svg"}]},
+{"id":"220:4423","name":"Growth motif","css":"absolute h-[144px] left-[604px] overflow-clip top-[172px] w-[128px]","tag":"div","children":[
+{"id":"220:4424","name":"Growth bar","css":"absolute bg-[#c9c0ff] h-[64.8px] left-0 opacity-80 rounded-[3px] top-[79.2px] w-[26px]","tag":"div"},
+{"id":"220:4425","name":"Growth bar","css":"absolute bg-[#c9c0ff] h-[93.6px] left-[34px] opacity-80 rounded-[3px] top-[50.4px] w-[26px]","tag":"div"},
+{"id":"220:4426","name":"Growth bar","css":"absolute bg-[#c9c0ff] h-[118.08px] left-[68px] opacity-80 rounded-[3px] top-[25.92px] w-[26px]","tag":"div"},
+{"id":"220:4427","name":"Growth bar","css":"absolute bg-[#c9c0ff] h-[144px] left-[102px] opacity-80 rounded-[3px] top-0 w-[26px]","tag":"div"}]},
+{"id":"220:4428","name":"Poster masthead","css":"[word-break:break-word] absolute font-normal h-[15px] leading-[normal] left-[32px] not-italic overflow-clip text-[#c9c0ff] text-[12px] top-[32px] w-[704px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4429","css":"absolute left-0 top-0","tag":"p","text":"SUNWAY / CAMPUS SERIES"},
+{"id":"220:4430","css":"absolute left-[674px] top-0","tag":"p","text":"2026"}]},
+{"id":"220:4431","name":"Poster typography","css":"[word-break:break-word] absolute h-[119px] left-[32px] not-italic overflow-clip top-[131.5px] w-[704px]","tag":"div","children":[
+{"id":"220:4432","css":"absolute font-extrabold leading-[0] left-0 text-[46px] text-white top-0 w-[704px]","tag":"div","children":[{"css":"leading-[0.98] mb-0","tag":"p","text":"THE FINANCE"},{"css":"leading-[0.98]","tag":"p","text":"EXCHANGE"}]},
+{"id":"220:4433","css":"absolute font-semibold leading-[normal] left-0 text-[#c9c0ff] text-[11px] top-[106px] w-[704px]","tag":"p","text":"IDEAS. INSIGHTS. CONNECTIONS."}]},
+{"id":"220:4434","name":"Poster footer","css":"[word-break:break-word] absolute h-[17px] leading-[normal] left-[32px] not-italic overflow-clip text-[#c9c0ff] top-[335px] w-[704px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4435","css":"absolute font-semibold left-0 text-[14px] top-0","tag":"p","text":"20 NOV 2026"},
+{"id":"220:4436","css":"absolute font-normal left-[578px] text-[12px] top-0","tag":"p","text":"SUNWAY UNIVERSITY"}]}]},
+{"id":"220:4437","name":"About this event","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[360px] left-0 overflow-clip rounded-[16px] top-[408px] w-[768px]","tag":"div","children":[
+{"id":"220:4438","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[27px] not-italic text-[#20243a] text-[22px] top-[27px] whitespace-nowrap","tag":"p","text":"Where finance meets possibility."},
+{"id":"220:4439","css":"[word-break:break-word] absolute font-normal leading-[1.75] left-[27px] not-italic text-[#697086] text-[14px] top-[70px] w-[712px]","tag":"p","text":"Go beyond the headlines and explore how financial decisions shape our future. Join Sunway Business Investment Society for an afternoon of industry insights, practical conversations and meaningful connections with fellow students."},
+{"id":"220:4440","css":"[word-break:break-word] absolute font-normal leading-[1.75] left-[27px] not-italic text-[#697086] text-[14px] top-[161px] w-[712px]","tag":"p","text":"Hear from finance professionals about emerging careers, discuss investing fundamentals and practise asking the questions that matter. All disciplines are welcome — no finance background or prior investing experience needed."},
+{"id":"220:4441","name":"Event highlights","css":"absolute h-[79px] left-[27px] overflow-clip top-[252px] w-[712px]","tag":"div","children":[
+{"id":"220:4442","name":"Highlight","css":"absolute bg-[#f8f9fc] h-[79px] left-0 overflow-clip rounded-[8px] top-0 w-[226.667px]","tag":"div","children":[
+{"id":"220:4443","name":"lightbulb","css":"absolute left-[16px] size-[22px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"7c9241fdba753be3.svg"}]},
+{"id":"220:4445","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[16px] not-italic text-[#20243a] text-[12px] top-[48px] w-[194.667px]","tag":"p","text":"Industry insights"}]},
+{"id":"220:4446","name":"Highlight","css":"absolute bg-[#f8f9fc] h-[79px] left-[242.67px] overflow-clip rounded-[8px] top-0 w-[226.667px]","tag":"div","children":[
+{"id":"220:4447","name":"messages-square","css":"absolute left-[16px] size-[22px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"247069895b3f4203.svg"}]},
+{"id":"220:4449","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[16px] not-italic text-[#20243a] text-[12px] top-[48px] w-[194.667px]","tag":"p","text":"Student Q&A"}]},
+{"id":"220:4450","name":"Highlight","css":"absolute bg-[#f8f9fc] h-[79px] left-[485.33px] overflow-clip rounded-[8px] top-0 w-[226.667px]","tag":"div","children":[
+{"id":"220:4451","name":"users-round","css":"absolute left-[16px] size-[22px] top-[16px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"5c46fbee80a092bc.svg"}]},
+{"id":"220:4453","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[16px] not-italic text-[#20243a] text-[12px] top-[48px] w-[194.667px]","tag":"p","text":"Peer networking"}]}]}]},
+{"id":"220:4454","name":"Event schedule","css":"[word-break:break-word] absolute bg-white border border-[#e5e7eb] border-solid h-[272px] left-0 not-italic overflow-clip rounded-[16px] top-[792px] w-[768px]","tag":"div","children":[
+{"id":"220:4455","name":"Section heading","css":"absolute h-[27px] leading-[normal] left-[27px] overflow-clip top-[27px] w-[712px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4456","css":"absolute font-bold left-0 text-[#20243a] text-[22px] top-0","tag":"p","text":"Your afternoon, at a glance"},
+{"id":"220:4457","css":"absolute font-normal left-[633px] text-[#697086] text-[12px] top-0","tag":"p","text":"All times MYT"}]},
+{"id":"220:4458","name":"Schedule item","css":"absolute font-normal h-[43px] left-[27px] overflow-clip top-[74px] w-[712px]","tag":"div","children":[
+{"id":"220:4459","css":"absolute leading-[1.6] left-0 text-[#6254d9] text-[12px] top-0 w-[116px]","tag":"p","text":"2:00–2:15 PM"},
+{"id":"220:4460","name":"Session","css":"absolute h-[43px] left-[136px] overflow-clip top-0 w-[576px]","tag":"div","children":[
+{"id":"220:4461","css":"absolute leading-[normal] left-0 text-[#20243a] text-[14px] top-0 w-[576px]","tag":"p","text":"Check-in & welcome"},
+{"id":"220:4462","css":"absolute leading-[1.5] left-0 text-[#697086] text-[13px] top-[23px] w-[576px]","tag":"p","text":"Meet the organising team and settle into JC Hall."}]}]},
+{"id":"220:4463","name":"Schedule item","css":"absolute font-normal h-[43px] left-[27px] overflow-clip top-[137px] w-[712px]","tag":"div","children":[
+{"id":"220:4464","css":"absolute leading-[1.6] left-0 text-[#6254d9] text-[12px] top-0 w-[116px]","tag":"p","text":"2:15–3:30 PM"},
+{"id":"220:4465","name":"Session","css":"absolute h-[43px] left-[136px] overflow-clip top-0 w-[576px]","tag":"div","children":[
+{"id":"220:4466","css":"absolute leading-[normal] left-0 text-[#20243a] text-[14px] top-0 w-[576px]","tag":"p","text":"Industry exchange & live Q&A"},
+{"id":"220:4467","css":"absolute leading-[1.5] left-0 text-[#697086] text-[13px] top-[23px] w-[576px]","tag":"p","text":"Explore career pathways and the ideas moving finance forward."}]}]},
+{"id":"220:4468","name":"Schedule item","css":"absolute font-normal h-[43px] left-[27px] overflow-clip top-[200px] w-[712px]","tag":"div","children":[
+{"id":"220:4469","css":"absolute leading-[1.6] left-0 text-[#6254d9] text-[12px] top-0 w-[116px]","tag":"p","text":"3:30–5:00 PM"},
+{"id":"220:4470","name":"Session","css":"absolute h-[43px] left-[136px] overflow-clip top-0 w-[576px]","tag":"div","children":[
+{"id":"220:4471","css":"absolute leading-[normal] left-0 text-[#20243a] text-[14px] top-0 w-[576px]","tag":"p","text":"Connections & closing"},
+{"id":"220:4472","css":"absolute leading-[1.5] left-0 text-[#697086] text-[13px] top-[23px] w-[576px]","tag":"p","text":"Small-group conversations, peer networking and key takeaways."}]}]}]}]},
+{"id":"220:4473","name":"Registration and organiser","css":"absolute h-[942px] left-[792px] overflow-clip top-0 w-[352px]","tag":"div","children":[
+{"id":"220:4474","name":"Registration card","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[558px] left-0 overflow-clip rounded-[16px] shadow-[0px_4px_16px_0px_#20243a08] top-0 w-[352px]","tag":"div","children":[
+{"id":"220:4475","name":"Entry information","css":"absolute h-[31px] left-[23px] overflow-clip top-[23px] w-[304px]","tag":"div","children":[
+{"id":"220:4476","css":"[word-break:break-word] absolute font-bold leading-[normal] left-0 not-italic text-[#20243a] text-[26px] top-0 whitespace-nowrap","tag":"p","text":"Free entry"},
+{"id":"220:4477","name":"Badge","css":"absolute bg-[#e2f7f3] h-[27px] left-[218px] overflow-clip rounded-[100px] top-[2px] w-[86px]","tag":"div","children":[
+{"id":"220:4478","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[10px] not-italic text-[#087d71] text-[12px] top-[6px] whitespace-nowrap","tag":"p","text":"On campus"}]}]},
+{"id":"220:4479","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[23px] not-italic text-[#697086] text-[12px] top-[74px] whitespace-nowrap","tag":"p","text":"Open to all Sunway University students"},
+{"id":"220:4480","name":"Divider","css":"absolute bg-[#e5e7eb] h-px left-[23px] top-[109px] w-[304px]","tag":"div"},
+{"id":"220:4481","name":"Event logistics","css":"absolute h-[147px] left-[23px] overflow-clip top-[130px] w-[304px]","tag":"div","children":[
+{"id":"220:4482","name":"Event detail","css":"absolute h-[37px] left-0 overflow-clip top-0 w-[304px]","tag":"div","children":[
+{"id":"220:4483","name":"calendar-days","css":"absolute left-0 size-[20px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"ec58bea2f46e4440.svg"}]},
+{"id":"220:4485","name":"Detail information","css":"[word-break:break-word] absolute h-[37px] left-[32px] not-italic overflow-clip top-0 w-[272px]","tag":"div","children":[
+{"id":"220:4486","css":"absolute font-normal leading-[normal] left-0 text-[#697086] text-[11px] top-0 whitespace-nowrap","tag":"p","text":"Date"},
+{"id":"220:4487","css":"absolute font-semibold leading-[1.45] left-0 text-[#20243a] text-[13px] top-[18px] w-[272px]","tag":"p","text":"20 Nov 2026 · Friday"}]}]},
+{"id":"220:4488","name":"Event detail","css":"absolute h-[37px] left-0 overflow-clip top-[55px] w-[304px]","tag":"div","children":[
+{"id":"220:4489","name":"clock-3","css":"absolute left-0 size-[20px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"e0eecc45caba407a.svg"}]},
+{"id":"220:4491","name":"Detail information","css":"[word-break:break-word] absolute h-[37px] left-[32px] not-italic overflow-clip top-0 w-[272px]","tag":"div","children":[
+{"id":"220:4492","css":"absolute font-normal leading-[normal] left-0 text-[#697086] text-[11px] top-0 whitespace-nowrap","tag":"p","text":"Time"},
+{"id":"220:4493","css":"absolute font-semibold leading-[1.45] left-0 text-[#20243a] text-[13px] top-[18px] w-[272px]","tag":"p","text":"2:00–5:00 PM MYT"}]}]},
+{"id":"220:4494","name":"Event detail","css":"absolute h-[37px] left-0 overflow-clip top-[110px] w-[304px]","tag":"div","children":[
+{"id":"220:4495","name":"map-pin","css":"absolute left-0 size-[20px] top-0","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"13446232593ad943.svg"}]},
+{"id":"220:4497","name":"Detail information","css":"[word-break:break-word] absolute h-[37px] left-[32px] not-italic overflow-clip top-0 w-[272px]","tag":"div","children":[
+{"id":"220:4498","css":"absolute font-normal leading-[normal] left-0 text-[#697086] text-[11px] top-0 whitespace-nowrap","tag":"p","text":"Venue"},
+{"id":"220:4499","css":"absolute font-semibold leading-[1.45] left-0 text-[#20243a] text-[13px] top-[18px] w-[272px]","tag":"p","text":"JC Hall, Sunway University"}]}]}]},
+{"id":"220:4500","name":"Divider","css":"absolute bg-[#e5e7eb] h-px left-[23px] top-[297px] w-[304px]","tag":"div"},
+{"id":"220:4501","name":"Capacity","css":"absolute h-[55px] left-[23px] overflow-clip top-[318px] w-[304px]","tag":"div","children":[
+{"id":"220:4502","name":"Availability","css":"[word-break:break-word] absolute font-normal h-[16px] leading-[normal] left-0 not-italic overflow-clip top-0 w-[304px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4503","css":"absolute left-0 text-[#6254d9] text-[13px] top-0","tag":"p","text":"32 spots available"},
+{"id":"220:4504","css":"absolute left-[230px] text-[#697086] text-[12px] top-0","tag":"p","text":"Capacity 120"}]},
+{"id":"220:4505","name":"Capacity track","css":"absolute bg-[#eeeafe] h-[6px] left-0 overflow-clip rounded-[100px] top-[26px] w-[304px]","tag":"div","children":[
+{"id":"220:4506","name":"Occupied places","css":"absolute bg-[#6254d9] h-[6px] left-0 rounded-[100px] top-0 w-[223px]","tag":"div"}]},
+{"id":"220:4507","css":"[word-break:break-word] absolute font-normal leading-[normal] left-0 not-italic text-[#697086] text-[11px] top-[42px] whitespace-nowrap","tag":"p","text":"88 of 120 places taken"}]},
+{"id":"220:4508","name":"Deadline","css":"[word-break:break-word] absolute h-[34px] leading-[normal] left-[23px] not-italic overflow-clip top-[393px] w-[304px] whitespace-nowrap","tag":"div","children":[
+{"id":"220:4509","css":"absolute font-normal left-0 text-[#697086] text-[11px] top-0","tag":"p","text":"Registration deadline"},
+{"id":"220:4510","css":"absolute font-semibold left-0 text-[#20243a] text-[13px] top-[18px]","tag":"p","text":"18 Nov 2026"}]},
+{"id":"220:4511","name":"Action Buttons","css":"absolute h-[48px] left-[23px] overflow-clip top-[447px] w-[304px]","tag":"div","children":[
+{"id":"220:4512","name":"Action button","css":"absolute bg-[#6254d9] border border-[#6254d9] border-solid h-[48px] left-0 overflow-clip rounded-[8px] top-0 w-[304px]","tag":"div","children":[
+{"id":"220:4513","name":"ticket","css":"absolute left-[109.5px] size-[18px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"b798345e2dc0f3af.svg"}]},
+{"id":"220:4515","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[135.5px] not-italic text-[14px] text-white top-[14.5px] whitespace-nowrap","tag":"p","text":"Register"}]}]},
+{"id":"220:4516","css":"-translate-x-1/2 [word-break:break-word] absolute font-normal leading-[1.6] left-[175px] not-italic text-[#697086] text-[11px] text-center top-[515px] w-[304px]","tag":"p","text":"Reserve your place now. Cancel anytime from My Events."}]},
+{"id":"220:4517","name":"Organiser card","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[179px] left-0 overflow-clip rounded-[16px] top-[582px] w-[352px]","tag":"div","children":[
+{"id":"220:4518","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[23px] not-italic text-[#697086] text-[11px] top-[23px] whitespace-nowrap","tag":"p","text":"MEET YOUR ORGANISER"},
+{"id":"220:4519","name":"Club identity","css":"absolute h-[48px] left-[23px] overflow-clip top-[52px] w-[304px]","tag":"div","children":[
+{"id":"220:4520","name":"Club monogram","css":"absolute bg-[#27234e] left-0 overflow-clip rounded-[12px] size-[48px] top-0","tag":"div","children":[
+{"id":"220:4521","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[8px] not-italic text-[14px] text-white top-[15.5px] whitespace-nowrap","tag":"p","text":"SBIS"}]},
+{"id":"220:4522","css":"[word-break:break-word] absolute font-normal leading-[1.5] left-[60px] not-italic text-[#20243a] text-[14px] top-[3px] w-[244px]","tag":"p","text":"Sunway Business Investment Society"}]},
+{"id":"220:4523","css":"[word-break:break-word] absolute font-normal leading-[0] left-[23px] not-italic text-[#697086] text-[12px] top-[116px] w-[304px]","tag":"div","children":[{"css":"leading-[1.6] mb-0","tag":"p","text":"Jamie Lee · Event Director"},{"css":"leading-[1.6]","tag":"p","text":"Questions? Contact the club via Student LIFE."}]}]},
+{"id":"220:4524","name":"Before you go","css":"absolute bg-[#e2f7f3] h-[157px] left-0 overflow-clip rounded-[12px] top-[785px] w-[352px]","tag":"div","children":[
+{"id":"220:4525","name":"info","css":"absolute left-[20px] size-[20px] top-[20px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"9a40bec13f4d4593.svg"}]},
+{"id":"220:4527","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[20px] not-italic text-[#20243a] text-[14px] top-[50px] whitespace-nowrap","tag":"p","text":"A little preparation goes a long way."},
+{"id":"220:4528","css":"[word-break:break-word] absolute font-normal leading-[1.65] left-[20px] not-italic text-[#697086] text-[12px] top-[77px] w-[312px]","tag":"p","text":"Bring your student ID and arrive 15 minutes early. Smart casual is welcome. The venue is on campus in Bandar Sunway, Selangor."}]}]}]},
+{"id":"220:4529","name":"Page footer","css":"absolute h-[21px] left-[32px] overflow-clip top-[1310px] w-[1144px]","tag":"div","children":[
+{"id":"220:4530","css":"[word-break:break-word] absolute font-normal leading-[normal] left-0 not-italic text-[#697086] text-[11px] top-[8px] whitespace-nowrap","tag":"p","text":"Clubify · Sunway University, Malaysia"}]}]}]}]},
+{"id":"220:4532","name":"Modal overlay","css":"absolute bg-[#20243a80] block h-[1451px] left-0 top-0 w-[1440px]","tag":"a","to":"220:4151"},
+{"id":"220:4533","name":"Registration confirmation dialog","css":"absolute h-[514px] left-[452px] overflow-clip top-[296px] w-[536px]","tag":"div","children":[
+{"id":"220:4534","name":"Component / Confirmation Modal","css":"absolute bg-white h-[514px] left-0 overflow-clip rounded-[16px] shadow-[0px_24px_64px_0px_#17152f30] top-0 w-[536px]","tag":"div","children":[
+{"id":"220:4535","name":"Modal heading","css":"absolute h-[48px] left-[32px] overflow-clip top-[32px] w-[472px]","tag":"div","children":[
+{"id":"220:4536","name":"Confirmation icon","css":"absolute bg-[#eeeafe] left-0 overflow-clip rounded-[12px] size-[48px] top-0","tag":"div","children":[
+{"id":"220:4537","name":"calendar-check","css":"absolute left-[12px] size-[24px] top-[12px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"380fa2fcf75bbc00.svg"}]}]},
+{"id":"220:4539","name":"x","css":"absolute left-[452px] size-[20px] top-[14px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"d544ed03d5e131d9.svg"}]}]},
+{"id":"220:4541","name":"Modal introduction","css":"[word-break:break-word] absolute h-[83px] left-[32px] not-italic overflow-clip top-[104px] w-[472px]","tag":"div","children":[
+{"id":"220:4542","css":"absolute font-bold leading-[normal] left-0 text-[#20243a] text-[24px] top-0 w-[472px]","tag":"p","text":"Ready to join the exchange?"},
+{"id":"220:4543","css":"absolute font-normal leading-[1.6] left-0 text-[#697086] text-[14px] top-[39px] w-[472px]","tag":"p","text":"Confirm your place at this event. You can cancel your registration later from My Events."}]},
+{"id":"220:4544","name":"Registration summary","css":"absolute bg-[#f8f9fc] h-[160px] left-[32px] overflow-clip rounded-[12px] top-[211px] w-[472px]","tag":"div","children":[
+{"id":"220:4545","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[20px] not-italic text-[#20243a] text-[17px] top-[20px] w-[432px]","tag":"p","text":"The Finance Exchange 2026"},
+{"id":"220:4546","name":"Event detail","css":"absolute h-[19px] left-[20px] overflow-clip top-[55px] w-[432px]","tag":"div","children":[
+{"id":"220:4547","name":"calendar-days","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"f7bcc89392d24488.svg"}]},
+{"id":"220:4549","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[408px]","tag":"p","text":"20 Nov 2026"}]},
+{"id":"220:4550","name":"Event detail","css":"absolute h-[19px] left-[20px] overflow-clip top-[88px] w-[432px]","tag":"div","children":[
+{"id":"220:4551","name":"clock-3","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"ab85c5a40017297a.svg"}]},
+{"id":"220:4553","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[408px]","tag":"p","text":"2:00–5:00 PM MYT"}]},
+{"id":"220:4554","name":"Event detail","css":"absolute h-[19px] left-[20px] overflow-clip top-[121px] w-[432px]","tag":"div","children":[
+{"id":"220:4555","name":"map-pin","css":"absolute left-0 size-[16px] top-[1.5px]","tag":"div","children":[{"css":"absolute block inset-0 max-w-none size-full","tag":"img","src":"03d8949772c92f59.svg"}]},
+{"id":"220:4557","css":"[word-break:break-word] absolute font-normal leading-[1.45] left-[24px] not-italic text-[#697086] text-[13px] top-0 w-[408px]","tag":"p","text":"JC Hall, Sunway University"}]}]},
+{"id":"220:4558","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[32px] not-italic text-[#697086] text-[12px] top-[395px] w-[472px]","tag":"p","text":"Registering as Alex Tan · DEMO-STU001"},
+{"id":"220:4559","name":"Action Buttons","css":"absolute h-[48px] left-[32px] overflow-clip top-[434px] w-[472px]","tag":"div","children":[
+{"id":"220:4560","name":"Action button","css":"absolute bg-white block border border-[#e5e7eb] border-solid h-[48px] left-0 overflow-clip rounded-[8px] top-0 w-[88px]","tag":"a","to":"220:4151","children":[
+{"id":"220:4561","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[19px] not-italic text-[#6254d9] text-[14px] text-left top-[14.5px] whitespace-nowrap","tag":"p","text":"Cancel"}]},
+{"id":"220:4562","name":"Action button","css":"absolute bg-[#6254d9] block border border-[#6254d9] border-solid h-[48px] left-[100px] overflow-clip rounded-[8px] top-0 w-[372px]","tag":"a","to":"220:4564","children":[
+{"id":"220:4563","css":"[word-break:break-word] absolute font-semibold leading-[normal] left-[114.5px] not-italic text-[14px] text-left text-white top-[14.5px] whitespace-nowrap","tag":"p","text":"Confirm Registration"}]}]}]}]}]}

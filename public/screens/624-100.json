@@ -1,0 +1,14 @@
+
+{"id":"624:100","name":"00 · University Admin sign-in","css":"bg-[#f8f9fc] relative size-full","tag":"div","children":[
+{"id":"624:101","name":"Clubify welcome","css":"[word-break:break-word] absolute bg-[#6254d9] h-[920px] left-0 not-italic overflow-clip text-white top-0 w-[600px]","tag":"div","children":[
+{"id":"624:102","css":"absolute font-bold leading-[normal] left-[56px] text-[32px] top-[62px] whitespace-nowrap","tag":"p","text":"Clubify"},
+{"id":"624:103","css":"absolute font-normal leading-[normal] left-[57px] text-[16px] top-[112px] whitespace-nowrap","tag":"p","text":"Sunway University, Malaysia"},
+{"id":"624:104","css":"absolute font-bold leading-[0] left-[56px] text-[58px] top-[316px] w-[480px]","tag":"div","children":[{"css":"leading-[normal] mb-0","tag":"p","text":"University"},{"css":"leading-[normal]","tag":"p","text":"Admin Portal"}]},
+{"id":"624:105","css":"absolute font-normal leading-[normal] left-[58px] text-[22px] top-[480px] whitespace-nowrap","tag":"p","text":"Student LIFE workspace"}]},
+{"id":"624:106","name":"Admin access","css":"absolute bg-white border border-[#e5e7eb] border-solid h-[408px] left-[700px] overflow-clip rounded-[14px] top-[247px] w-[620px]","tag":"div","children":[
+{"id":"624:107","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[39px] not-italic text-[#20243a] text-[34px] top-[39px] whitespace-nowrap","tag":"p","text":"Sign in to Clubify"},
+{"id":"624:108","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[39px] not-italic text-[#545c70] text-[16px] top-[97px] whitespace-nowrap","tag":"p","text":"University Administrator · Student LIFE"},
+{"id":"624:109","css":"[word-break:break-word] absolute font-bold leading-[normal] left-[39px] not-italic text-[#20243a] text-[20px] top-[176px] whitespace-nowrap","tag":"p","text":"Taylor Wong"},
+{"id":"624:110","css":"[word-break:break-word] absolute font-normal leading-[normal] left-[39px] not-italic text-[#545c70] text-[14px] top-[215px] whitespace-nowrap","tag":"p","text":"Fictional account for usability testing."},
+{"id":"624:10530","name":"Primary action","css":"absolute bg-[#6254d9] content-stretch flex h-[44px] items-center left-[39px] px-[14px] rounded-[8px] top-[276px]","tag":"a","to":"646:2","children":[
+{"id":"624:10531","css":"[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[14px] text-left text-white whitespace-nowrap","tag":"p","text":"Continue as University Admin"}]}]}]}

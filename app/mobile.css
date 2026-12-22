@@ -1,0 +1,261 @@
+/* The desktop artboards use fixed poster and chart coordinates. Keep those
+   compositions together while the surrounding UI flows down the page. */
+@media (max-width: 850px) {
+  .screen[data-screen="588:309"] section.absolute,
+  .screen[data-screen="648:385"] section.absolute {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+  .screen[data-screen="588:309"] section article {
+    max-width: 100%;
+  }
+  .auth > div {
+    min-height: 100dvh;
+    height: auto;
+  }
+  .auth [data-layer="Authentication content"] {
+    flex: 1 0 auto;
+    overflow: visible;
+  }
+  .auth [data-layer="Role Selection Panel"] {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin-inline: auto;
+  }
+  .auth [data-layer="Header"] p {
+    max-width: 100%;
+  }
+  .auth [data-layer="Header"] .text-\[36px\] {
+    font-size: min(7.4vw, 28px);
+  }
+  .auth [data-layer="Role Cards"] p,
+  .auth [data-layer="Header"] p {
+    white-space: normal;
+    width: auto;
+  }
+  .screen:not(.auth) {
+    width: 100%;
+    height: auto !important;
+    min-height: 100dvh;
+  }
+  .screen:not(.auth) > div {
+    min-height: 100dvh;
+    padding: 14px;
+    overflow: visible;
+  }
+  .screen:not(.auth)
+    :is(div, p, span):not(
+      [data-art],
+      [data-art] *,
+      [data-edit] *,
+      [data-art-icon],
+      [data-art-icon] *
+    ) {
+    position: relative;
+    inset: auto;
+    translate: none;
+    transform: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    min-height: 0;
+    width: auto;
+    overflow: visible;
+    flex: none;
+  }
+  .screen:not(.auth)
+    :where(
+      div:not(
+        [data-art],
+        [data-art] *,
+        [data-art-icon],
+        [data-art-icon] *,
+        [data-edit],
+        [data-edit] *
+      )
+    ) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .screen:not(.auth) div[data-art] {
+    position: relative;
+    inset: auto;
+    max-width: 100%;
+    overflow: hidden;
+    margin-inline: auto;
+    flex: none;
+  }
+  .screen:not(.auth) div[data-art-icon] {
+    position: relative;
+    inset: auto;
+    flex: none;
+  }
+  .screen:not(.auth) [data-layer="Sidebar"],
+  .screen:not(.auth) [data-layer="Tutorial context"],
+  .screen:not(.auth) [data-layer="Dialog backdrop"],
+  .screen:not(.auth) [data-layer="Modal overlay"],
+  .screen:not(.auth) [data-layer="Row divider"],
+  .screen:not(.auth) [data-layer="Table header surface"],
+  .screen:not(.auth) [data-layer="Page footer"],
+  .screen:not(.auth) [data-layer="Table header"],
+  .screen:not(.auth) [data-layer="Header"],
+  .screen:not(.auth) [data-layer="Admin header"],
+  .screen:not(.auth) [data-layer="Committee header"],
+  .screen:not(.auth) [data-layer="Portal body"] > [data-layer="Sidebar"] {
+    display: none !important;
+  }
+  .screen:not(.auth) [data-edit] {
+    min-height: 48px;
+    display: flex;
+    flex-direction: row;
+    padding: 10px 12px;
+    width: 100%;
+  }
+  .screen:not(.auth) [data-edit] textarea {
+    min-height: 96px;
+  }
+  .screen:not(.auth) [data-layer="Table row"],
+  .screen:not(.auth) [data-layer="Event Card"],
+  .screen:not(.auth) [data-layer="Registered event card"] {
+    padding: 14px;
+    gap: 10px;
+  }
+  .screen:not(.auth) [role="button"]:not([data-art-icon], [data-art] *) {
+    min-height: 40px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+  }
+  .screen:not(.auth) [data-layer="star"] {
+    display: inline-flex;
+    min-width: 28px;
+  }
+  .screen:not(.auth) [data-layer="Event Grid"] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr));
+  }
+  .screen:not(.auth) [data-layer="Event Card"] [data-art] {
+    width: 100%;
+    margin: 0;
+  }
+  .screen:not(.auth) [data-layer="Statistics"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .screen:not(.auth) [data-layer="Category filters"] {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .screen:not(.auth) [data-layer="Date filter"],
+  .screen:not(.auth) [data-layer="Back navigation"],
+  .screen:not(.auth) [data-layer="Sort control"] {
+    flex-direction: row;
+  }
+  .screen:not(.auth)
+    div:has(> [data-layer="Dialog backdrop"])
+    > :has(~ [data-layer="Dialog backdrop"]),
+  .screen:not(.auth)
+    div:has(> [data-layer="Registration confirmation dialog"])
+    > [data-layer="Student portal"],
+  .screen:not(.auth)
+    div:has(> [data-layer="Cancellation confirmation dialog"])
+    > [data-layer="Student portal"] {
+    display: none !important;
+  }
+  .screen:not(.auth) [data-layer="Component / Confirmation Modal"] {
+    padding: 20px;
+  }
+  .screen.admin > div > div:has(> [role="button"]) {
+    padding: 16px;
+  }
+  .screen:not(.auth) [data-layer="Category filter"] {
+    padding: 9px 12px;
+  }
+  .screen:not(.auth) [data-layer="Main Content"] {
+    padding: 0;
+  }
+  .screen:not(.auth) [data-layer="Event metadata"] > div,
+  .screen:not(.auth) [data-layer="Event detail"] {
+    flex-direction: row;
+    align-items: center;
+  }
+  .screen:not(.auth) div[data-layer="Page Heading"] p {
+    max-width: 100%;
+  }
+  .screen:not(.auth) div:has(> [data-layer="star"]) {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .screen:not(.auth) [data-mobile-row] {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .screen:not(.auth) [data-mobile-row] p:first-child {
+    font-weight: 650;
+  }
+  .screen:not(.auth) [data-mobile-row] [role="button"] {
+    align-items: start;
+  }
+  .screen:not(.auth) [data-layer="Table cell"] {
+    padding: 0;
+  }
+  .screen:not(.auth) [data-layer="Information card"] {
+    padding: 16px;
+  }
+  .screen:not(.auth) div[data-layer="Portal body"] {
+    display: flex;
+  }
+  .screen:not(.auth) [data-layer="Event Grid"] > p {
+    padding: 16px;
+  }
+  .screen:not(.auth) [data-layer="Approval timeline"] {
+    overflow: auto;
+  }
+  .screen:not(.auth) [data-layer="Status tabs"] {
+    flex-flow: row wrap;
+  }
+  .screen:not(.auth) [data-layer="Page content"] {
+    padding: 0;
+  }
+  .screen:not(.auth) .mobile-table {
+    display: flex;
+  }
+}
+@media (min-width: 851px) {
+  .mobile-bar {
+    display: none;
+  }
+}
+.mobile-bar {
+  background: white;
+  padding: 16px 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.mobile-bar > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mobile-bar button {
+  color: #6254d9;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px;
+}
+.mobile-bar nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: left;
+  margin-top: 12px;
+}
